@@ -121,7 +121,13 @@ first(meros, <span class="hljs-number">10</span>) |&gt; println</code></pre>
 <div class="code-output"><pre><code class="plaintext hljs">メロスは激怒した。必
 </code></pre></div>
 <pre><code class="julia hljs"><span class="hljs-keyword">using</span> Awabi
-tokenizer = Sys.iswindows() ? Tokenizer(<span class="hljs-built_in">Dict</span>(<span class="hljs-string">&quot;dicdir&quot;</span> =&gt; <span class="hljs-string">&quot;C:\\Program Files (x86)\\MeCab\\dic\\ipadic&quot;</span>)) : Tokenizer()
+tokenizer = <span class="hljs-keyword">if</span> Sys.iswindows()
+    Tokenizer(<span class="hljs-built_in">Dict</span>(<span class="hljs-string">&quot;dicdir&quot;</span> =&gt; <span class="hljs-string">&quot;C:\\Program Files (x86)\\MeCab\\dic\\ipadic&quot;</span>))
+<span class="hljs-keyword">elseif</span> Sys.isapple()
+    Tokenizer(<span class="hljs-string">&quot;/opt/homebrew/etc/mecabrc&quot;</span>) <span class="hljs-comment"># Homebrewでインストールした場合</span>
+<span class="hljs-keyword">else</span>
+    Tokenizer()
+<span class="hljs-keyword">end</span>
 
 tokenize(tokenizer, <span class="hljs-string">&quot;すもももももももものうち&quot;</span>) |&gt; println</code></pre>
 <div class="code-output"><pre><code class="plaintext hljs">[(&quot;すもも&quot;, &quot;名詞,一般,*,*,*,*,すもも,スモモ,スモモ&quot;), (&quot;も&quot;, &quot;助詞,係助詞,*,*,*,*,も,モ,モ&quot;), (&quot;もも&quot;, &quot;名詞,一般,*,*,*,*,もも,モモ,モモ&quot;), (&quot;も&quot;, &quot;助詞,係助詞,*,*,*,*,も,モ,モ&quot;), (&quot;もも&quot;, &quot;名詞,一般,*,*,*,*,もも,モモ,モモ&quot;), (&quot;の&quot;, &quot;助詞,連体化,*,*,*,*,の,ノ,ノ&quot;), (&quot;うち&quot;, &quot;名詞,非自立,副詞可能,*,*,*,うち,ウチ,ウチ&quot;)]
@@ -173,7 +179,7 @@ tokenize(tokenizer, <span class="hljs-string">&quot;すもももももももも�
 
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: February 08, 2024. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 26, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->

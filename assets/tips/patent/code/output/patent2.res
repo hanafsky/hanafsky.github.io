@@ -39,10 +39,13 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
     <link href="https://fonts.googleapis.com/css?family=Product+Sans" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700" rel="stylesheet"/>
     <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
       body { transition: none; }
         </style>
+    <script></script>
     <script>
-      window.version = 'patent-search.search_20240108_RC01';
+      window.version = 'patent-search.search_20261211_RC01';
 
       function sendFeedback() {
         userfeedback.api.startFeedback({
@@ -61,17 +64,19 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
       
       
       window.experiments.definitions = true;
+      window.experiments.plogs = true;
 
       window.Polymer = {
         dom: 'shady',
         lazyRegister: true,
       };
         </script>
-    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20240108_RC01/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
-    <link href="//www.gstatic.com/patent-search/frontend/patent-search.search_20240108_RC01/scs/compiled_dir/search-app-vulcanized.html" rel="import"/>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261211_RC01/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261211_RC01/scs/compiled_dir/search-app-vulcanized.html" rel="import"/>
   </head>
   <body unresolved="">
-    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20240108_RC01/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261211_RC01/scs/compiled_dir/search-app-vulcanized.js"></script>
     <search-app>
       <article class="result" itemscope="" itemtype="http://schema.org/ScholarlyArticle">
         <h1 itemprop="pageTitle">
@@ -180,7 +185,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
           </dt>
           <dd itemprop="legalStatusIfi" itemscope="">
             <span itemprop="status">
-              Active
+              Expired - Fee Related
             </span>
             , expires
             <time datetime="2029-12-11" itemprop="expiration">
@@ -250,31 +255,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
             2017-12-12
           </time>
         </dd>
-        <dt>
-          Family has litigation
-          <meta bool="" content="true" itemprop="hasLitigation"/>
-        </dt>
-        <dd>
-          <a href="https://patents.darts-ip.com/?family=42198835&amp;utm_source=google_patent&amp;utm_medium=platform_link&amp;utm_campaign=public_patent_search&amp;patent=US9839852%28B2%29" itemprop="litigationLink" rel="nofollow"></a>
-        </dd>
-        <dd itemprop="events" itemscope="" repeat="">
-          <time datetime="" itemprop="date"></time>
-          <span itemprop="title">
-            First worldwide family litigation filed
-          </span>
-          <span itemprop="type">
-            litigation
-          </span>
-          <span bool="" content="true" itemprop="critical">
-            Critical
-          </span>
-          <span itemprop="externalLink">
-            https://patents.darts-ip.com/?family=42198835&amp;utm_source=google_patent&amp;utm_medium=platform_link&amp;utm_campaign=public_patent_search&amp;patent=US9839852(B2)
-          </span>
-          <span itemprop="description" repeat="">
-            "Global patent litigation dataset” by Darts-ip is licensed under a Creative Commons Attribution 4.0 International License.
-          </span>
-        </dd>
         <dd itemprop="events" itemscope="" repeat="">
           <time datetime="" itemprop="date"></time>
           <span itemprop="title">
@@ -283,8 +263,11 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
           <span itemprop="type">
             litigation
           </span>
+          <span bool="" content="true" itemprop="critical">
+            Critical
+          </span>
           <span itemprop="externalLink">
-            https://portal.unifiedpatents.com/litigation/Court%20of%20Appeals%20for%20the%20Federal%20Circuit/case/2019-2399
+            https://portal.unifiedpatents.com/litigation/Court%20of%20Appeals%20for%20the%20Federal%20Circuit/case/19-2399
           </span>
           <span itemprop="description" repeat="">
             Source: Court of Appeals for the Federal Circuit
@@ -444,7 +427,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
             Status
           </time>
           <span itemprop="title">
-            Active
+            Expired - Fee Related
           </span>
           <span itemprop="type">
             legal-status
@@ -508,7 +491,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
           </li>
           <li itemprop="links" itemscope="" repeat="">
             <meta content="globalDossierLink" itemprop="id"/>
-            <a href="https://globaldossier.uspto.gov/#/result/patent/US/9839852/1" itemprop="url" target="_blank">
+            <a href="https://globaldossier.uspto.gov/result/application/US/14840634/1" itemprop="url" target="_blank">
               <span itemprop="text">
                 Global Dossier
               </span>
@@ -3204,7 +3187,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                   —
                   <span itemprop="Description">
-                    Musical staff, tablature or score displays, e.g. for score reading during a performance.
+                    Musical staff, tablature or score displays, e.g. for score reading during a performance
                   </span>
                   <meta content="true" itemprop="Leaf"/>
                   <meta content="true" itemprop="Additional"/>
@@ -5987,6 +5970,153 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
             </li>
           </ul>
         </section>
+        <section>
+          <h2>
+            Landscapes
+          </h2>
+          <ul>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Engineering &amp; Computer Science
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Multimedia
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Physics &amp; Mathematics
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Acoustics &amp; Sound
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Theoretical Computer Science
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Business, Economics &amp; Management
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Educational Administration
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Educational Technology
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                General Physics &amp; Mathematics
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Optics &amp; Photonics
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Human Computer Interaction
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Auxiliary Devices For Music
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Electrophonic Musical Instruments
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+            <li itemprop="landscapes" itemscope="" repeat="">
+              <span itemprop="name">
+                Electrically Operated Instructional Devices
+              </span>
+              (
+              <span itemprop="type">
+                AREA
+              </span>
+              )
+            </li>
+          </ul>
+        </section>
         <section itemprop="abstract" itemscope="">
           <h2>
             Abstract
@@ -8243,10 +8373,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               Interactive guitar game
             </span>
             <span itemprop="ifiStatus">
-              Active
-            </span>
-            <span itemprop="ifiExpiration">
-              2029-12-11
+              Expired - Fee Related
             </span>
             <a href="/patent/US9839852B2/en">
               <span itemprop="representativePublication">
@@ -8604,10 +8731,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     US14/840,634
                   </span>
                   <span itemprop="ifiStatus">
-                    Active
-                  </span>
-                  <span itemprop="ifiExpiration">
-                    2029-12-11
+                    Expired - Fee Related
                   </span>
                   <a href="/patent/US9839852B2/en">
                     <span itemprop="representativePublication">
@@ -8786,7 +8910,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
             </tbody>
           </table>
           <h2>
-            Cited By (3)
+            Cited By (8)
           </h2>
           <table>
             <caption>
@@ -8814,9 +8938,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
             <tbody>
               <tr itemprop="forwardReferencesOrig" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2018231315A1/en">
+                  <a href="/patent/US20180366096A1/en">
                     <span itemprop="publicationNumber">
-                      WO2018231315A1
+                      US20180366096A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -8836,7 +8960,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Glembin Mark
+                    Mark Glembin
                   </span>
                 </td>
                 <td itemprop="title">
@@ -8899,10 +9023,150 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
                 </td>
               </tr>
+              <tr itemprop="forwardReferencesOrig" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US11893898B2/en">
+                    <span itemprop="publicationNumber">
+                      US11893898B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2020-12-02
+                </td>
+                <td itemprop="publicationDate">
+                  2024-02-06
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Joytunes Ltd.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesOrig" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US11900825B2/en">
+                    <span itemprop="publicationNumber">
+                      US11900825B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2020-12-02
+                </td>
+                <td itemprop="publicationDate">
+                  2024-02-13
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Joytunes Ltd.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesOrig" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/EP4345795A1/en">
+                    <span itemprop="publicationNumber">
+                      EP4345795A1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2022-09-30
+                </td>
+                <td itemprop="publicationDate">
+                  2024-04-03
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Yousician Oy
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Repertoire
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesOrig" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US11972693B2/en">
+                    <span itemprop="publicationNumber">
+                      US11972693B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2020-12-02
+                </td>
+                <td itemprop="publicationDate">
+                  2024-04-30
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Joytunes Ltd.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Method, device, system and apparatus for creating and/or selecting exercises for learning playing a music instrument
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesOrig" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US12243437B2/en">
+                    <span itemprop="publicationNumber">
+                      US12243437B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2020-12-02
+                </td>
+                <td itemprop="publicationDate">
+                  2025-03-04
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Simply Ltd.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Crowd-based device configuration selection of a music teaching system
+                </td>
+              </tr>
             </tbody>
           </table>
           <h2>
-            Families Citing this family (90)
+            Families Citing this family (101)
           </h2>
           <table>
             <caption>
@@ -9014,9 +9278,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/EP2206539A1/en">
+                  <a href="/patent/EP2173444A2/en">
                     <span itemprop="publicationNumber">
-                      EP2206539A1
+                      EP2173444A2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -9029,7 +9293,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2007-06-14
                 </td>
                 <td itemprop="publicationDate">
-                  2010-07-14
+                  2010-04-14
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -9195,9 +9459,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2009-06-26
@@ -9288,9 +9549,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2009-07-20
@@ -9309,9 +9567,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US9492756B2/en">
+                  <a href="/patent/WO2011030225A2/en">
                     <span itemprop="publicationNumber">
-                      US9492756B2
+                      WO2011030225A2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -9324,15 +9582,43 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2009-09-14
                 </td>
                 <td itemprop="publicationDate">
-                  2016-11-15
+                  2011-03-17
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Joytunes Ltd.
+                    Joytunes, Ltd.
                   </span>
                 </td>
                 <td itemprop="title">
-                  System and method for analyzing a digitalized musical performance
+                  System and method for improving musical education
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/EP2494432B1/en">
+                    <span itemprop="publicationNumber">
+                      EP2494432B1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2009-10-27
+                </td>
+                <td itemprop="publicationDate">
+                  2019-05-29
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Harmonix Music Systems, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Gesture-based user interface
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -9365,65 +9651,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US8702485B2/en">
+                  <a href="/patent/US8550908B2/en">
                     <span itemprop="publicationNumber">
-                      US8702485B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2010-06-11
-                </td>
-                <td itemprop="publicationDate">
-                  2014-04-22
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Harmonix Music Systems, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Dance game and tutorial
-                </td>
-              </tr>
-              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US10357714B2/en">
-                    <span itemprop="publicationNumber">
-                      US10357714B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2009-10-27
-                </td>
-                <td itemprop="publicationDate">
-                  2019-07-23
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Harmonix Music Systems, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Gesture-based user interface for navigating a menu
-                </td>
-              </tr>
-              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US8874243B2/en">
-                    <span itemprop="publicationNumber">
-                      US8874243B2
+                      US8550908B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -9436,7 +9666,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2010-03-16
                 </td>
                 <td itemprop="publicationDate">
-                  2014-10-28
+                  2013-10-08
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -9597,6 +9827,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Consolidated game flow for learning productivity applications
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/CA2802348A1/en">
+                    <span itemprop="publicationNumber">
+                      CA2802348A1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2010-06-11
+                </td>
+                <td itemprop="publicationDate">
+                  2011-12-15
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Harmonix Music Systems, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Dance game and tutorial
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -9803,9 +10061,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US9601118B2/en">
+                  <a href="/patent/WO2012053371A1/en">
                     <span itemprop="publicationNumber">
-                      US9601118B2
+                      WO2012053371A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -9821,11 +10079,11 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2010-10-20
                 </td>
                 <td itemprop="publicationDate">
-                  2017-03-21
+                  2012-04-26
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Megachips Corporation
+                    株式会社メガチップス
                   </span>
                 </td>
                 <td itemprop="title">
@@ -9834,9 +10092,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/FI20115401A/en">
+                  <a href="/patent/FI20115401A7/en">
                     <span itemprop="publicationNumber">
-                      FI20115401A
+                      FI20115401A7
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -9844,9 +10102,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2011-04-26
@@ -9860,35 +10115,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  SYSTEM AND METHOD FOR TRAINING THE MUSIC PLAYER
-                </td>
-              </tr>
-              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US9477574B2/en">
-                    <span itemprop="publicationNumber">
-                      US9477574B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2011-05-12
-                </td>
-                <td itemprop="publicationDate">
-                  2016-10-25
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Microsoft Technology Licensing, Llc
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Collection of intranet activity data
+                  System and method for providing exercise in playing a music instrument
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -9917,6 +10144,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Automatic social graph calculation
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US9477574B2/en">
+                    <span itemprop="publicationNumber">
+                      US9477574B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2011-05-12
+                </td>
+                <td itemprop="publicationDate">
+                  2016-10-25
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Microsoft Technology Licensing, Llc
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Collection of intranet activity data
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -10157,9 +10412,40 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2015100429A1/en">
+                  <a href="/patent/US12562073B2/en">
                     <span itemprop="publicationNumber">
-                      WO2015100429A1
+                      US12562073B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2013-09-05
+                </td>
+                <td itemprop="publicationDate">
+                  2026-02-24
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Keith Grafman
+                  </span>
+                </td>
+                <td itemprop="title">
+                  System and method for learning to play a musical instrument
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/CN105848733B/en">
+                    <span itemprop="publicationNumber">
+                      CN105848733B
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -10172,22 +10458,22 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2013-12-26
                 </td>
                 <td itemprop="publicationDate">
-                  2015-07-02
+                  2018-02-13
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Icon Health &amp; Fitness, Inc.
+                    爱康保健健身有限公司
                   </span>
                 </td>
                 <td itemprop="title">
-                  Magnetic resistance mechanism in a cable machine
+                  Magnetic resistance mechanism in hawser apparatus
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/EP3090355A4/en">
+                  <a href="/patent/CN106030566B/en">
                     <span itemprop="publicationNumber">
-                      EP3090355A4
+                      CN106030566B
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -10203,15 +10489,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2014-01-03
                 </td>
                 <td itemprop="publicationDate">
-                  2017-05-31
+                  2019-03-01
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Yahoo! Inc.
+                    奥誓公司
                   </span>
                 </td>
                 <td itemprop="title">
-                  Systems and methods for content processing
+                  System and method for content processing
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -10244,9 +10530,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US10725650B2/en">
+                  <a href="/patent/WO2015141260A1/en">
                     <span itemprop="publicationNumber">
-                      US10725650B2
+                      WO2015141260A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -10262,15 +10548,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2014-03-17
                 </td>
                 <td itemprop="publicationDate">
-                  2020-07-28
+                  2015-09-24
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Kabushiki Kaisha Kawai Gakki Seisakusho
+                    株式会社河合楽器製作所
                   </span>
                 </td>
                 <td itemprop="title">
-                  Handwritten music sign recognition device and program
+                  Handwritten music notation recognition device and program
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -10360,7 +10646,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  It is incorporated to the funicular system of treadmill
+                  Cable system incorporated into the treadmill
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -10511,6 +10797,37 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
+                  <a href="/patent/US10286314B2/en">
+                    <span itemprop="publicationNumber">
+                      US10286314B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2015-05-14
+                </td>
+                <td itemprop="publicationDate">
+                  2019-05-14
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Activision Publishing, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  System and method for providing continuous gameplay in a multiplayer video game through an unbounded gameplay session
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
                   <a href="/patent/EP3095494A1/en">
                     <span itemprop="publicationNumber">
                       EP3095494A1
@@ -10605,9 +10922,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2015-09-30
@@ -10750,34 +11064,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US10856394B2/en">
-                    <span itemprop="publicationNumber">
-                      US10856394B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2016-02-04
-                </td>
-                <td itemprop="publicationDate">
-                  2020-12-01
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Lutron Technology Company Llc
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Configuring a load control system
-                </td>
-              </tr>
-              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
-                <td>
                   <a href="/patent/USD789416S1/en">
                     <span itemprop="publicationNumber">
                       USD789416S1
@@ -10802,6 +11088,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Display screen or portion thereof with animated graphical user interface
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US10856394B2/en">
+                    <span itemprop="publicationNumber">
+                      US10856394B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2016-02-04
+                </td>
+                <td itemprop="publicationDate">
+                  2020-12-01
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Lutron Technology Company Llc
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Configuring a load control system
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -10834,34 +11148,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US10272317B2/en">
-                    <span itemprop="publicationNumber">
-                      US10272317B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2016-03-18
-                </td>
-                <td itemprop="publicationDate">
-                  2019-04-30
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Icon Health &amp; Fitness, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Lighted pace feature in a treadmill
-                </td>
-              </tr>
-              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
-                <td>
                   <a href="/patent/US10493349B2/en">
                     <span itemprop="publicationNumber">
                       US10493349B2
@@ -10886,6 +11172,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Display on exercise device
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US10272317B2/en">
+                    <span itemprop="publicationNumber">
+                      US10272317B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2016-03-18
+                </td>
+                <td itemprop="publicationDate">
+                  2019-04-30
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Icon Health &amp; Fitness, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Lighted pace feature in a treadmill
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -11008,9 +11322,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2018068203A1/en">
+                  <a href="/patent/CN109791740B/en">
                     <span itemprop="publicationNumber">
-                      WO2018068203A1
+                      CN109791740B
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11018,23 +11332,20 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2016-10-11
                 </td>
                 <td itemprop="publicationDate">
-                  2018-04-19
+                  2021-05-07
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Sunland Information Technology Co., Ltd.
+                    森兰信息科技（上海）有限公司
                   </span>
                 </td>
                 <td itemprop="title">
-                  A smart detecting and feedback system for smart piano
+                  Intelligent detection and feedback system for intelligent piano
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -11157,9 +11468,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US20210049926A1/en">
+                  <a href="/patent/CN111684508A/en">
                     <span itemprop="publicationNumber">
-                      US20210049926A1
+                      CN111684508A
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11175,22 +11486,22 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2018-01-26
                 </td>
                 <td itemprop="publicationDate">
-                  2021-02-18
+                  2020-09-18
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Eric Damián ARELLANO NAVA
+                    埃里克·达米安·阿雷拉诺·纳瓦
                   </span>
                 </td>
                 <td itemprop="title">
-                  Integral visual learning system for the electric guitar and similar instruments
+                  An integrated visual learning system for learning electric guitar and similar instruments
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/SG11202008719YA/en">
+                  <a href="/patent/AU2019232022B2/en">
                     <span itemprop="publicationNumber">
-                      SG11202008719YA
+                      AU2019232022B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11198,19 +11509,16 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2018-03-09
                 </td>
                 <td itemprop="publicationDate">
-                  2020-10-29
+                  2024-09-05
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Rite Hite Holding Corp
+                    Rite-Hite Holding Corporation
                   </span>
                 </td>
                 <td itemprop="title">
@@ -11343,6 +11651,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2019-09-24
@@ -11392,9 +11703,37 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US20210389748A1/en">
+                  <a href="/patent/US11880184B2/en">
                     <span itemprop="publicationNumber">
-                      US20210389748A1
+                      US11880184B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2020-05-29
+                </td>
+                <td itemprop="publicationDate">
+                  2024-01-23
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Honeywell International Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Operator console providing guidance for operator decisions
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US11934172B2/en">
+                    <span itemprop="publicationNumber">
+                      US11934172B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11410,7 +11749,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2020-06-15
                 </td>
                 <td itemprop="publicationDate">
-                  2021-12-16
+                  2024-03-19
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -11423,9 +11762,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US20220080320A1/en">
+                  <a href="/patent/CN115052670B/en">
                     <span itemprop="publicationNumber">
-                      US20220080320A1
+                      CN115052670B
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11441,15 +11780,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2020-09-11
                 </td>
                 <td itemprop="publicationDate">
-                  2022-03-17
+                  2026-02-27
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Sony Group Corporation
+                    索尼集团公司
                   </span>
                 </td>
                 <td itemprop="title">
-                  Mini-games in music experiences
+                  Mini-games in the music experience
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
@@ -11485,9 +11824,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/USD940158S1/en">
+                  <a href="/patent/US10990247B1/en">
                     <span itemprop="publicationNumber">
-                      USD940158S1
+                      US10990247B1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11503,7 +11842,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2020-10-21
                 </td>
                 <td itemprop="publicationDate">
-                  2022-01-04
+                  2021-04-27
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -11511,14 +11850,14 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Display screen or portion thereof with animated graphical user interface
+                  System and method for analysis and visualization of incident data
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US20230252908A2/en">
+                  <a href="/patent/US11996070B1/en">
                     <span itemprop="publicationNumber">
-                      US20230252908A2
+                      US11996070B1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11531,25 +11870,25 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="priorityDate">
-                  2020-12-02
+                  2021-01-08
                 </td>
                 <td itemprop="publicationDate">
-                  2023-08-10
+                  2024-05-28
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Joytunes Ltd.
+                    John Michael Helms
                   </span>
                 </td>
                 <td itemprop="title">
-                  Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
+                  Isolated guitar string audio capture and visual string indication and chord-finger number overlay process and system
                 </td>
               </tr>
               <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US20230107473A1/en">
+                  <a href="/patent/US12047707B2/en">
                     <span itemprop="publicationNumber">
-                      US20230107473A1
+                      US12047707B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -11565,7 +11904,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2021-09-30
                 </td>
                 <td itemprop="publicationDate">
-                  2023-04-06
+                  2024-07-23
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -11573,7 +11912,240 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Providing midi controls within a virtual conferencing system
+                  Providing MIDI controls within a virtual conferencing system
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US12380871B2/en">
+                    <span itemprop="publicationNumber">
+                      US12380871B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2022-01-21
+                </td>
+                <td itemprop="publicationDate">
+                  2025-08-05
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Band Industries Holding SAL
+                  </span>
+                </td>
+                <td itemprop="title">
+                  System, apparatus, and method for recording sound
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/CN114797102A/en">
+                    <span itemprop="publicationNumber">
+                      CN114797102A
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2022-04-26
+                </td>
+                <td itemprop="publicationDate">
+                  2022-07-29
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    网易（杭州）网络有限公司
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Information display method and device, computer readable storage medium and electronic equipment
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US12254540B2/en">
+                    <span itemprop="publicationNumber">
+                      US12254540B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2022-08-31
+                </td>
+                <td itemprop="publicationDate">
+                  2025-03-18
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Sonaria 3D Music, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Frequency interval visualization education and entertainment system and method
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/EP4345794A1/en">
+                    <span itemprop="publicationNumber">
+                      EP4345794A1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2022-09-30
+                </td>
+                <td itemprop="publicationDate">
+                  2024-04-03
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Yousician Oy
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Personalized curriculum
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US11749238B1/en">
+                    <span itemprop="publicationNumber">
+                      US11749238B1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2022-12-12
+                </td>
+                <td itemprop="publicationDate">
+                  2023-09-05
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Muse Cy Limited
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Context based tab autoscrolling
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/JP1799693S/en">
+                    <span itemprop="publicationNumber">
+                      JP1799693S
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2024-09-27
+                </td>
+                <td itemprop="publicationDate">
+                  2025-05-28
+                </td>
+                <td></td>
+                <td itemprop="title">
+                  Images for displaying biological information
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/JP1818883S/en">
+                    <span itemprop="publicationNumber">
+                      JP1818883S
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2025-01-08
+                </td>
+                <td itemprop="publicationDate">
+                  2026-02-12
+                </td>
+                <td></td>
+                <td itemprop="title">
+                  Remote control image for autonomous vehicles
+                </td>
+              </tr>
+              <tr itemprop="forwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/JP1822604S/en">
+                    <span itemprop="publicationNumber">
+                      JP1822604S
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                  <span itemprop="examinerCited">
+                    *
+                  </span>
+                </td>
+                <td itemprop="priorityDate">
+                  2025-01-08
+                </td>
+                <td itemprop="publicationDate">
+                  2026-03-26
+                </td>
+                <td></td>
+                <td itemprop="title">
+                  Images for remote control of autonomous vehicles
                 </td>
               </tr>
             </tbody>
@@ -11891,9 +12463,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   1980-07-10
@@ -12174,9 +12743,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   1995-08-31
@@ -12282,34 +12848,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US5739457A/en">
-                    <span itemprop="publicationNumber">
-                      US5739457A
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  1996-09-26
-                </td>
-                <td itemprop="publicationDate">
-                  1998-04-14
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Devecka; John R.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Method and apparatus for simulating a jam session and instructing a user in how to play the drums
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
                   <a href="/patent/US6369313B2/en">
                     <span itemprop="publicationNumber">
                       US6369313B2
@@ -12330,6 +12868,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 <td>
                   <span itemprop="assigneeOriginal">
                     John R. Devecka
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Method and apparatus for simulating a jam session and instructing a user in how to play the drums
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US5739457A/en">
+                    <span itemprop="publicationNumber">
+                      US5739457A
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  1996-09-26
+                </td>
+                <td itemprop="publicationDate">
+                  1998-04-14
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Devecka; John R.
                   </span>
                 </td>
                 <td itemprop="title">
@@ -12422,9 +12988,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US6066791A/en">
+                  <a href="/patent/AU2340599A/en">
                     <span itemprop="publicationNumber">
-                      US6066791A
+                      AU2340599A
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -12437,11 +13003,11 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   1998-01-28
                 </td>
                 <td itemprop="publicationDate">
-                  2000-05-23
+                  1999-08-16
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Renarco, Inc.
+                    Renarco Inc.
                   </span>
                 </td>
                 <td itemprop="title">
@@ -12572,9 +13138,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   1998-08-31
@@ -12588,7 +13151,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Information retrieval method, information retrieval device and computer readable recording medium recording information retrieval program
+                  Information retrieval method, information retrieval device, and computer-readable recording medium recording information retrieval program
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -12672,14 +13235,14 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Music production game device, music production game method, and readable recording medium
+                  Music effect game device, music effect game method, and readable recording medium
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/ES2481615T3/en">
+                  <a href="/patent/AU4489400A/en">
                     <span itemprop="publicationNumber">
-                      ES2481615T3
+                      AU4489400A
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -12692,15 +13255,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   1999-04-26
                 </td>
                 <td itemprop="publicationDate">
-                  2014-07-31
+                  2000-11-10
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Gibson Brands, Inc.
+                    Gibson Guitar Corp.
                   </span>
                 </td>
                 <td itemprop="title">
-                  Musical instrument with output for stereo headphones
+                  Universal audio communications and control system and method
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -12728,14 +13291,14 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Game system and storage medium readable by computer
+                  Game system and computer-readable storage medium
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2001004871A1/en">
+                  <a href="/patent/AU5890900A/en">
                     <span itemprop="publicationNumber">
-                      WO2001004871A1
+                      AU5890900A
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -12748,7 +13311,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   1999-07-07
                 </td>
                 <td itemprop="publicationDate">
-                  2001-01-18
+                  2001-01-30
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -12812,7 +13375,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Music playing game device, method of displaying image for guiding play, and readable storage medium storing play guide image formation program
+                  Music performance game device, performance guide image display method, and readable recording medium storing performance guide image forming program
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -12957,9 +13520,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/JP2003536106A/en">
+                  <a href="/patent/AU2001244489A1/en">
                     <span itemprop="publicationNumber">
-                      JP2003536106A
+                      AU2001244489A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -12972,15 +13535,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2000-04-07
                 </td>
                 <td itemprop="publicationDate">
-                  2003-12-02
+                  2001-12-17
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    サーディス・ディヴェロプメンツ・リミテッド
+                    Thurdis Developments Limited
                   </span>
                 </td>
                 <td itemprop="title">
-                  Interactive multimedia device
+                  Interactive multimedia apparatus
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -13023,9 +13586,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2000-05-23
@@ -13067,7 +13627,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </span>
                 </td>
                 <td itemprop="title">
-                  Information processor and musical instrument provided with the information processor
+                  Information processing apparatus and musical instrument equipped with the information processing apparatus
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -13082,9 +13642,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2000-07-10
@@ -13131,9 +13688,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2002013002A2/en">
+                  <a href="/patent/JP2004506262A/en">
                     <span itemprop="publicationNumber">
-                      WO2002013002A2
+                      JP2004506262A
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13146,15 +13703,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2000-08-04
                 </td>
                 <td itemprop="publicationDate">
-                  2002-02-14
+                  2004-02-26
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Intrinsic Graphics, Inc.
+                    イントリンジック　グラフィックス，　インコーポレイテッド
                   </span>
                 </td>
                 <td itemprop="title">
-                  Development of graphics hardware and software
+                  Graphic hardware and software development
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -13243,9 +13800,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US6696631B2/en">
+                  <a href="/patent/AU2002305332A1/en">
                     <span itemprop="publicationNumber">
-                      US6696631B2
+                      AU2002305332A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13258,7 +13815,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2001-05-04
                 </td>
                 <td itemprop="publicationDate">
-                  2004-02-24
+                  2002-11-18
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -13309,9 +13866,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2001-06-08
@@ -13330,9 +13884,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US20040158462A1/en">
+                  <a href="/patent/AU2001270365A1/en">
                     <span itemprop="publicationNumber">
-                      US20040158462A1
+                      AU2001270365A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13345,11 +13899,11 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2001-06-11
                 </td>
                 <td itemprop="publicationDate">
-                  2004-08-12
+                  2002-12-23
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Rutledge Glen J.
+                    Ivl Technologies Ltd.
                   </span>
                 </td>
                 <td itemprop="title">
@@ -13358,9 +13912,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US7030307B2/en">
+                  <a href="/patent/WO2002101687A1/en">
                     <span itemprop="publicationNumber">
-                      US7030307B2
+                      WO2002101687A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13368,15 +13922,12 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2001-06-12
                 </td>
                 <td itemprop="publicationDate">
-                  2006-04-18
+                  2002-12-19
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -13427,9 +13978,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2001-10-03
@@ -13444,90 +13992,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Voice-controlled electronic musical instrument
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US7404202B2/en">
-                    <span itemprop="publicationNumber">
-                      US7404202B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2001-11-21
-                </td>
-                <td itemprop="publicationDate">
-                  2008-07-22
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Line 6, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  System, device, and method for providing secure electronic commerce transactions
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US6740803B2/en">
-                    <span itemprop="publicationNumber">
-                      US6740803B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2001-11-21
-                </td>
-                <td itemprop="publicationDate">
-                  2004-05-25
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Line 6, Inc
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Computing device to allow for the selection and display of a multimedia presentation of an audio file and to allow a user to play a musical instrument in conjunction with the multimedia presentation
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US6969797B2/en">
-                    <span itemprop="publicationNumber">
-                      US6969797B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2001-11-21
-                </td>
-                <td itemprop="publicationDate">
-                  2005-11-29
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Line 6, Inc
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Interface device to couple a musical instrument to a computing device to allow a user to play a musical instrument in conjunction with a multimedia presentation
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -13560,6 +14024,90 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
+                  <a href="/patent/US7030311B2/en">
+                    <span itemprop="publicationNumber">
+                      US7030311B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2001-11-21
+                </td>
+                <td itemprop="publicationDate">
+                  2006-04-18
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Line 6, Inc
+                  </span>
+                </td>
+                <td itemprop="title">
+                  System and method for delivering a multimedia presentation to a user and to allow the user to play a musical instrument in conjunction with the multimedia presentation
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US6969797B2/en">
+                    <span itemprop="publicationNumber">
+                      US6969797B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2001-11-21
+                </td>
+                <td itemprop="publicationDate">
+                  2005-11-29
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Line 6, Inc
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Interface device to couple a musical instrument to a computing device to allow a user to play a musical instrument in conjunction with a multimedia presentation
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US6740803B2/en">
+                    <span itemprop="publicationNumber">
+                      US6740803B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2001-11-21
+                </td>
+                <td itemprop="publicationDate">
+                  2004-05-25
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Line 6, Inc
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Computing device to allow for the selection and display of a multimedia presentation of an audio file and to allow a user to play a musical instrument in conjunction with the multimedia presentation
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
                   <a href="/patent/US7020635B2/en">
                     <span itemprop="publicationNumber">
                       US7020635B2
@@ -13588,9 +14136,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US7030311B2/en">
+                  <a href="/patent/US7404202B2/en">
                     <span itemprop="publicationNumber">
-                      US7030311B2
+                      US7404202B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13603,15 +14151,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2001-11-21
                 </td>
                 <td itemprop="publicationDate">
-                  2006-04-18
+                  2008-07-22
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Line 6, Inc
+                    Line 6, Inc.
                   </span>
                 </td>
                 <td itemprop="title">
-                  System and method for delivering a multimedia presentation to a user and to allow the user to play a musical instrument in conjunction with the multimedia presentation
+                  System, device, and method for providing secure electronic commerce transactions
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -13766,9 +14314,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2002-07-08
@@ -13843,9 +14388,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2004027577A2/en">
+                  <a href="/patent/AU2003275089A1/en">
                     <span itemprop="publicationNumber">
-                      WO2004027577A2
+                      AU2003275089A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13858,11 +14403,11 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2002-09-19
                 </td>
                 <td itemprop="publicationDate">
-                  2004-04-01
+                  2004-04-08
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Brian Reynolds
+                    William B. Hudak
                   </span>
                 </td>
                 <td itemprop="title">
@@ -13871,9 +14416,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2004064026A2/en">
+                  <a href="/patent/ATE428220T1/en">
                     <span itemprop="publicationNumber">
-                      WO2004064026A2
+                      ATE428220T1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -13886,15 +14431,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2003-01-09
                 </td>
                 <td itemprop="publicationDate">
-                  2004-07-29
+                  2009-04-15
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    Aerielle Group International Inc.
+                    Aerielle Technologies Inc
                   </span>
                 </td>
                 <td itemprop="title">
-                  Circuit and method for providing an auto-off and/or auto-on capability for an audio device
+                  CIRCUIT AND METHOD FOR PROVIDING AUTO-OFF AND/OR AUTO-ON CAPACITY FOR AN AUDIO DEVICE
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -14067,9 +14612,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2005104090A2/en">
+                  <a href="/patent/US7202408B2/en">
                     <span itemprop="publicationNumber">
-                      WO2005104090A2
+                      US7202408B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -14082,11 +14627,11 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2004-04-22
                 </td>
                 <td itemprop="publicationDate">
-                  2005-11-03
+                  2007-04-10
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    James Fallgatter
+                    James Calvin Fallgatter
                   </span>
                 </td>
                 <td itemprop="title">
@@ -14151,9 +14696,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/GB2433349B/en">
+                  <a href="/patent/WO2006042358A1/en">
                     <span itemprop="publicationNumber">
-                      GB2433349B
+                      WO2006042358A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -14166,7 +14711,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2004-10-22
                 </td>
                 <td itemprop="publicationDate">
-                  2010-03-17
+                  2006-04-27
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -14273,9 +14818,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2005-04-26
@@ -14416,9 +14958,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2005-09-06
@@ -14559,9 +15098,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2006-01-17
@@ -14608,34 +15144,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US7459624B2/en">
-                    <span itemprop="publicationNumber">
-                      US7459624B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2006-03-29
-                </td>
-                <td itemprop="publicationDate">
-                  2008-12-02
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Harmonix Music Systems, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Game controller simulating a musical instrument
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
                   <a href="/patent/US8003872B2/en">
                     <span itemprop="publicationNumber">
                       US8003872B2
@@ -14660,6 +15168,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Facilitating interaction with a music-based video game
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US7459624B2/en">
+                    <span itemprop="publicationNumber">
+                      US7459624B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2006-03-29
+                </td>
+                <td itemprop="publicationDate">
+                  2008-12-02
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Harmonix Music Systems, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Game controller simulating a musical instrument
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -15038,9 +15574,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2007-03-23
@@ -15115,9 +15648,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/CN101977663A/en">
+                  <a href="/patent/AU2009206663A1/en">
                     <span itemprop="publicationNumber">
-                      CN101977663A
+                      AU2009206663A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -15130,15 +15663,15 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2008-01-24
                 </td>
                 <td itemprop="publicationDate">
-                  2011-02-16
+                  2009-07-30
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
-                    745有限责任公司
+                    745 Llc
                   </span>
                 </td>
                 <td itemprop="title">
-                  Methods and apparatus for stringed controllers and/or instruments
+                  Method and apparatus for stringed controllers and/or instruments
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -15311,34 +15844,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US7935880B2/en">
-                    <span itemprop="publicationNumber">
-                      US7935880B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2009-05-29
-                </td>
-                <td itemprop="publicationDate">
-                  2011-05-03
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Harmonix Music Systems, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Dynamically displaying a pitch range
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
                   <a href="/patent/US7923620B2/en">
                     <span itemprop="publicationNumber">
                       US7923620B2
@@ -15367,6 +15872,62 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
+                  <a href="/patent/US7935880B2/en">
+                    <span itemprop="publicationNumber">
+                      US7935880B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2009-05-29
+                </td>
+                <td itemprop="publicationDate">
+                  2011-05-03
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Harmonix Music Systems, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Dynamically displaying a pitch range
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US8026435B2/en">
+                    <span itemprop="publicationNumber">
+                      US8026435B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2009-05-29
+                </td>
+                <td itemprop="publicationDate">
+                  2011-09-27
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Harmonix Music Systems, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Selectively displaying song lyrics
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
                   <a href="/patent/US8080722B2/en">
                     <span itemprop="publicationNumber">
                       US8080722B2
@@ -15391,6 +15952,34 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Preventing an unintentional deploy of a bonus in a video game
+                </td>
+              </tr>
+              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US8076564B2/en">
+                    <span itemprop="publicationNumber">
+                      US8076564B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="priorityDate">
+                  2009-05-29
+                </td>
+                <td itemprop="publicationDate">
+                  2011-12-13
+                </td>
+                <td>
+                  <span itemprop="assigneeOriginal">
+                    Harmonix Music Systems, Inc.
+                  </span>
+                </td>
+                <td itemprop="title">
+                  Scoring a musical performance after a period of ambiguity
                 </td>
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
@@ -15451,65 +16040,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/US8076564B2/en">
+                  <a href="/patent/AU2010256339A1/en">
                     <span itemprop="publicationNumber">
-                      US8076564B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2009-05-29
-                </td>
-                <td itemprop="publicationDate">
-                  2011-12-13
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Harmonix Music Systems, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Scoring a musical performance after a period of ambiguity
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US8026435B2/en">
-                    <span itemprop="publicationNumber">
-                      US8026435B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="priorityDate">
-                  2009-05-29
-                </td>
-                <td itemprop="publicationDate">
-                  2011-09-27
-                </td>
-                <td>
-                  <span itemprop="assigneeOriginal">
-                    Harmonix Music Systems, Inc.
-                  </span>
-                </td>
-                <td itemprop="title">
-                  Selectively displaying song lyrics
-                </td>
-              </tr>
-              <tr itemprop="backwardReferencesFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US20120266738A1/en">
-                    <span itemprop="publicationNumber">
-                      US20120266738A1
+                      AU2010256339A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -15522,7 +16055,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   2009-06-01
                 </td>
                 <td itemprop="publicationDate">
-                  2012-10-25
+                  2012-01-19
                 </td>
                 <td>
                   <span itemprop="assigneeOriginal">
@@ -15769,9 +16302,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                     )
                   </a>
-                  <span itemprop="examinerCited">
-                    *
-                  </span>
                 </td>
                 <td itemprop="priorityDate">
                   2010-10-04
@@ -15834,10 +16364,10 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                   </a>
                   <span itemprop="legalStatusCat">
-                    active
+                    not_active
                   </span>
                   <span itemprop="legalStatus">
-                    Application Filing
+                    Ceased
                   </span>
                 </li>
               </ul>
@@ -15892,10 +16422,10 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                     </span>
                   </a>
                   <span itemprop="legalStatusCat">
-                    active
+                    not_active
                   </span>
                   <span itemprop="legalStatus">
-                    Active
+                    Expired - Fee Related
                   </span>
                   <span bool="" content="true" itemprop="thisApp"></span>
                 </li>
@@ -16152,7 +16682,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
           </table>
         </section>
         <h2>
-          Cited By (4)
+          Cited By (10)
         </h2>
         <table>
           <caption>
@@ -16180,37 +16710,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
           <tbody>
             <tr itemprop="forwardReferences" itemscope="" repeat="">
               <td>
-                <a href="/patent/WO2018231315A1/en">
-                  <span itemprop="publicationNumber">
-                    WO2018231315A1
-                  </span>
-                  (
-                  <span itemprop="primaryLanguage">
-                    en
-                  </span>
-                  )
-                </a>
-                <span itemprop="examinerCited">
-                  *
-                </span>
-              </td>
-              <td itemprop="priorityDate">
-                2017-06-15
-              </td>
-              <td itemprop="publicationDate">
-                2018-12-20
-              </td>
-              <td>
-                <span itemprop="assigneeOriginal">
-                  Glembin Mark
-                </span>
-              </td>
-              <td itemprop="title">
-                System for music transcription
-              </td>
-            </tr>
-            <tr itemprop="forwardReferences" itemscope="" repeat="">
-              <td>
                 <a href="/patent/US20180366096A1/en">
                   <span itemprop="publicationNumber">
                     US20180366096A1
@@ -16234,6 +16733,37 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               <td>
                 <span itemprop="assigneeOriginal">
                   Mark Glembin
+                </span>
+              </td>
+              <td itemprop="title">
+                System for music transcription
+              </td>
+            </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/WO2018231315A1/en">
+                  <span itemprop="publicationNumber">
+                    WO2018231315A1
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+                <span itemprop="examinerCited">
+                  *
+                </span>
+              </td>
+              <td itemprop="priorityDate">
+                2017-06-15
+              </td>
+              <td itemprop="publicationDate">
+                2018-12-20
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Glembin Mark
                 </span>
               </td>
               <td itemprop="title">
@@ -16296,6 +16826,174 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
               </td>
             </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/US11893898B2/en">
+                  <span itemprop="publicationNumber">
+                    US11893898B2
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+              </td>
+              <td itemprop="priorityDate">
+                2020-12-02
+              </td>
+              <td itemprop="publicationDate">
+                2024-02-06
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Joytunes Ltd.
+                </span>
+              </td>
+              <td itemprop="title">
+                Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
+              </td>
+            </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/US11900825B2/en">
+                  <span itemprop="publicationNumber">
+                    US11900825B2
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+              </td>
+              <td itemprop="priorityDate">
+                2020-12-02
+              </td>
+              <td itemprop="publicationDate">
+                2024-02-13
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Joytunes Ltd.
+                </span>
+              </td>
+              <td itemprop="title">
+                Method and apparatus for an adaptive and interactive teaching of playing a musical instrument
+              </td>
+            </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/US11972693B2/en">
+                  <span itemprop="publicationNumber">
+                    US11972693B2
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+              </td>
+              <td itemprop="priorityDate">
+                2020-12-02
+              </td>
+              <td itemprop="publicationDate">
+                2024-04-30
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Joytunes Ltd.
+                </span>
+              </td>
+              <td itemprop="title">
+                Method, device, system and apparatus for creating and/or selecting exercises for learning playing a music instrument
+              </td>
+            </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/US12243437B2/en">
+                  <span itemprop="publicationNumber">
+                    US12243437B2
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+              </td>
+              <td itemprop="priorityDate">
+                2020-12-02
+              </td>
+              <td itemprop="publicationDate">
+                2025-03-04
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Simply Ltd.
+                </span>
+              </td>
+              <td itemprop="title">
+                Crowd-based device configuration selection of a music teaching system
+              </td>
+            </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/EP4345795A1/en">
+                  <span itemprop="publicationNumber">
+                    EP4345795A1
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+              </td>
+              <td itemprop="priorityDate">
+                2022-09-30
+              </td>
+              <td itemprop="publicationDate">
+                2024-04-03
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Yousician Oy
+                </span>
+              </td>
+              <td itemprop="title">
+                Repertoire
+              </td>
+            </tr>
+            <tr itemprop="forwardReferences" itemscope="" repeat="">
+              <td>
+                <a href="/patent/US12762971B2/en">
+                  <span itemprop="publicationNumber">
+                    US12762971B2
+                  </span>
+                  (
+                  <span itemprop="primaryLanguage">
+                    en
+                  </span>
+                  )
+                </a>
+              </td>
+              <td itemprop="priorityDate">
+                2022-09-30
+              </td>
+              <td itemprop="publicationDate">
+                2026-10-13
+              </td>
+              <td>
+                <span itemprop="assigneeOriginal">
+                  Yousician Oy Oy
+                </span>
+              </td>
+              <td itemprop="title">
+                Repertoire
+              </td>
+            </tr>
           </tbody>
         </table>
         <section>
@@ -16316,6 +17014,40 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
             <tbody>
               <tr itemprop="docdbFamily" itemscope="" repeat="">
                 <td>
+                  <a href="/patent/WO2010059994A2/en">
+                    <span itemprop="publicationNumber">
+                      WO2010059994A2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="publicationDate">
+                  2010-05-27
+                </td>
+              </tr>
+              <tr itemprop="docdbFamily" itemscope="" repeat="">
+                <td>
+                  <a href="/patent/US20100137049A1/en">
+                    <span itemprop="publicationNumber">
+                      US20100137049A1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td itemprop="publicationDate">
+                  2010-06-03
+                </td>
+              </tr>
+              <tr itemprop="docdbFamily" itemscope="" repeat="">
+                <td>
                   <a href="/patent/WO2010059994A3/en">
                     <span itemprop="publicationNumber">
                       WO2010059994A3
@@ -16329,23 +17061,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="publicationDate">
                   2010-09-02
-                </td>
-              </tr>
-              <tr itemprop="docdbFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US20150367239A1/en">
-                    <span itemprop="publicationNumber">
-                      US20150367239A1
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="publicationDate">
-                  2015-12-24
                 </td>
               </tr>
               <tr itemprop="docdbFamily" itemscope="" repeat="">
@@ -16401,9 +17116,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="docdbFamily" itemscope="" repeat="">
                 <td>
-                  <a href="/patent/WO2010059994A2/en">
+                  <a href="/patent/US20150367239A1/en">
                     <span itemprop="publicationNumber">
-                      WO2010059994A2
+                      US20150367239A1
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -16413,24 +17128,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </a>
                 </td>
                 <td itemprop="publicationDate">
-                  2010-05-27
-                </td>
-              </tr>
-              <tr itemprop="docdbFamily" itemscope="" repeat="">
-                <td>
-                  <a href="/patent/US20100137049A1/en">
-                    <span itemprop="publicationNumber">
-                      US20100137049A1
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td itemprop="publicationDate">
-                  2010-06-03
+                  2015-12-24
                 </td>
               </tr>
             </tbody>
@@ -16458,9 +17156,9 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
                   <meta content="true" itemprop="isPatent"/>
-                  <a href="/patent/US9839852B2/en">
+                  <a href="/patent/US9120016B2/en">
                     <span itemprop="publicationNumber">
-                      US9839852B2
+                      US9120016B2
                     </span>
                     (
                     <span itemprop="primaryLanguage">
@@ -16470,12 +17168,12 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </a>
                 </td>
                 <td>
-                  <time datetime="2017-12-12" itemprop="publicationDate">
-                    2017-12-12
+                  <time datetime="2015-09-01" itemprop="publicationDate">
+                    2015-09-01
                   </time>
                 </td>
                 <td itemprop="title">
-                  Interactive guitar game
+                  Interactive guitar game designed for learning to play the guitar
                 </td>
               </tr>
               <tr itemprop="similarDocuments" itemscope="" repeat="">
@@ -16591,6 +17289,25 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
+                  <meta content="true" itemprop="isScholar"/>
+                  <meta content="963958909237274801" itemprop="scholarID"/>
+                  <a href="/scholar/963958909237274801">
+                    <span itemprop="scholarAuthors">
+                      Percival et al.
+                    </span>
+                  </a>
+                </td>
+                <td>
+                  <time datetime="2007" itemprop="publicationDate">
+                    2007
+                  </time>
+                </td>
+                <td itemprop="title">
+                  Effective use of multimedia for computer-assisted musical instrument tutoring
+                </td>
+              </tr>
+              <tr itemprop="similarDocuments" itemscope="" repeat="">
+                <td>
                   <meta content="true" itemprop="isPatent"/>
                   <a href="/patent/JP2012515932A/en">
                     <span itemprop="publicationNumber">
@@ -16660,40 +17377,25 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               </tr>
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
-                  <meta content="true" itemprop="isScholar"/>
-                  <meta content="963958909237274801" itemprop="scholarID"/>
-                  <a href="/scholar/963958909237274801">
-                    <span itemprop="scholarAuthors">
-                      Percival et al.
+                  <meta content="true" itemprop="isPatent"/>
+                  <a href="/patent/JP2001096061A/en">
+                    <span itemprop="publicationNumber">
+                      JP2001096061A
                     </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
                   </a>
                 </td>
                 <td>
-                  <time datetime="2007" itemprop="publicationDate">
-                    2007
+                  <time datetime="2001-04-10" itemprop="publicationDate">
+                    2001-04-10
                   </time>
                 </td>
                 <td itemprop="title">
-                  Effective use of multimedia for computer-assisted musical instrument tutoring
-                </td>
-              </tr>
-              <tr itemprop="similarDocuments" itemscope="" repeat="">
-                <td>
-                  <meta content="true" itemprop="isScholar"/>
-                  <meta content="7866591645484422977" itemprop="scholarID"/>
-                  <a href="/scholar/7866591645484422977">
-                    <span itemprop="scholarAuthors">
-                      Coyle
-                    </span>
-                  </a>
-                </td>
-                <td>
-                  <time datetime="2012" itemprop="publicationDate">
-                    2012
-                  </time>
-                </td>
-                <td itemprop="title">
-                  The little book of talent: 52 tips for improving your skills
+                  Rhythm game device, rhythm game method, readable recording medium, and operation device
                 </td>
               </tr>
               <tr itemprop="similarDocuments" itemscope="" repeat="">
@@ -16768,52 +17470,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
                   <meta content="true" itemprop="isPatent"/>
-                  <a href="/patent/JP2001096061A/en">
-                    <span itemprop="publicationNumber">
-                      JP2001096061A
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td>
-                  <time datetime="2001-04-10" itemprop="publicationDate">
-                    2001-04-10
-                  </time>
-                </td>
-                <td itemprop="title">
-                  Machine and method of rhythm game, readable recording medium and operation device
-                </td>
-              </tr>
-              <tr itemprop="similarDocuments" itemscope="" repeat="">
-                <td>
-                  <meta content="true" itemprop="isPatent"/>
-                  <a href="/patent/US8414369B2/en">
-                    <span itemprop="publicationNumber">
-                      US8414369B2
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td>
-                  <time datetime="2013-04-09" itemprop="publicationDate">
-                    2013-04-09
-                  </time>
-                </td>
-                <td itemprop="title">
-                  Music game system and method of providing same
-                </td>
-              </tr>
-              <tr itemprop="similarDocuments" itemscope="" repeat="">
-                <td>
-                  <meta content="true" itemprop="isPatent"/>
                   <a href="/patent/JP4151189B2/en">
                     <span itemprop="publicationNumber">
                       JP4151189B2
@@ -16832,29 +17488,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Music game apparatus and method, and storage medium
-                </td>
-              </tr>
-              <tr itemprop="similarDocuments" itemscope="" repeat="">
-                <td>
-                  <meta content="true" itemprop="isPatent"/>
-                  <a href="/patent/EP2379186A1/en">
-                    <span itemprop="publicationNumber">
-                      EP2379186A1
-                    </span>
-                    (
-                    <span itemprop="primaryLanguage">
-                      en
-                    </span>
-                    )
-                  </a>
-                </td>
-                <td>
-                  <time datetime="2011-10-26" itemprop="publicationDate">
-                    2011-10-26
-                  </time>
-                </td>
-                <td itemprop="title">
-                  A method and a system for lyrics competition, educational purposes, advertising and advertising verification
                 </td>
               </tr>
               <tr itemprop="similarDocuments" itemscope="" repeat="">
@@ -16883,6 +17516,98 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
                   <meta content="true" itemprop="isPatent"/>
+                  <a href="/patent/US8414369B2/en">
+                    <span itemprop="publicationNumber">
+                      US8414369B2
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td>
+                  <time datetime="2013-04-09" itemprop="publicationDate">
+                    2013-04-09
+                  </time>
+                </td>
+                <td itemprop="title">
+                  Music game system and method of providing same
+                </td>
+              </tr>
+              <tr itemprop="similarDocuments" itemscope="" repeat="">
+                <td>
+                  <meta content="true" itemprop="isPatent"/>
+                  <a href="/patent/EP2379186A1/en">
+                    <span itemprop="publicationNumber">
+                      EP2379186A1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td>
+                  <time datetime="2011-10-26" itemprop="publicationDate">
+                    2011-10-26
+                  </time>
+                </td>
+                <td itemprop="title">
+                  A method and a system for lyrics competition, educational purposes, advertising and advertising verification
+                </td>
+              </tr>
+              <tr itemprop="similarDocuments" itemscope="" repeat="">
+                <td>
+                  <meta content="true" itemprop="isPatent"/>
+                  <a href="/patent/JP2001293246A/en">
+                    <span itemprop="publicationNumber">
+                      JP2001293246A
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td>
+                  <time datetime="2001-10-23" itemprop="publicationDate">
+                    2001-10-23
+                  </time>
+                </td>
+                <td itemprop="title">
+                  Rhythm game device, rhythm game method, readable recording medium, and operation device
+                </td>
+              </tr>
+              <tr itemprop="similarDocuments" itemscope="" repeat="">
+                <td>
+                  <meta content="true" itemprop="isPatent"/>
+                  <a href="/patent/KR102639061B1/en">
+                    <span itemprop="publicationNumber">
+                      KR102639061B1
+                    </span>
+                    (
+                    <span itemprop="primaryLanguage">
+                      en
+                    </span>
+                    )
+                  </a>
+                </td>
+                <td>
+                  <time datetime="2024-02-20" itemprop="publicationDate">
+                    2024-02-20
+                  </time>
+                </td>
+                <td itemprop="title">
+                  A game system using a piano and a piano practice method using the same
+                </td>
+              </tr>
+              <tr itemprop="similarDocuments" itemscope="" repeat="">
+                <td>
+                  <meta content="true" itemprop="isPatent"/>
                   <a href="/patent/JP2008207001A/en">
                     <span itemprop="publicationNumber">
                       JP2008207001A
@@ -16906,44 +17631,6 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
                   <meta content="true" itemprop="isScholar"/>
-                  <meta content="2026945087025219771" itemprop="scholarID"/>
-                  <a href="/scholar/2026945087025219771">
-                    <span itemprop="scholarAuthors">
-                      Ly
-                    </span>
-                  </a>
-                </td>
-                <td>
-                  <time datetime="2021" itemprop="publicationDate">
-                    2021
-                  </time>
-                </td>
-                <td itemprop="title">
-                  A waste of time? Or an effective learning tool?-Assessing the effectiveness of a digital games-based learning approach in music education
-                </td>
-              </tr>
-              <tr itemprop="similarDocuments" itemscope="" repeat="">
-                <td>
-                  <meta content="true" itemprop="isScholar"/>
-                  <meta content="12157844837971230011" itemprop="scholarID"/>
-                  <a href="/scholar/12157844837971230011">
-                    <span itemprop="scholarAuthors">
-                      Fernandes
-                    </span>
-                  </a>
-                </td>
-                <td>
-                  <time datetime="2021" itemprop="publicationDate">
-                    2021
-                  </time>
-                </td>
-                <td itemprop="title">
-                  Exploring possibilities in interactive technology to create cross-domain interactive breathing exercise games
-                </td>
-              </tr>
-              <tr itemprop="similarDocuments" itemscope="" repeat="">
-                <td>
-                  <meta content="true" itemprop="isScholar"/>
                   <meta content="2681193733006681866" itemprop="scholarID"/>
                   <a href="/scholar/2681193733006681866">
                     <span itemprop="scholarAuthors">
@@ -16958,6 +17645,25 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 </td>
                 <td itemprop="title">
                   Orpheus: A Voice-Controlled Game to Train Pitch Matching
+                </td>
+              </tr>
+              <tr itemprop="similarDocuments" itemscope="" repeat="">
+                <td>
+                  <meta content="true" itemprop="isScholar"/>
+                  <meta content="9162886781042465620" itemprop="scholarID"/>
+                  <a href="/scholar/9162886781042465620">
+                    <span itemprop="scholarAuthors">
+                      Quintero
+                    </span>
+                  </a>
+                </td>
+                <td>
+                  <time datetime="2024" itemprop="publicationDate">
+                    2024
+                  </time>
+                </td>
+                <td itemprop="title">
+                  A Comparison Between Learning the Classical Guitar and Fighting Videogames
                 </td>
               </tr>
               <tr itemprop="similarDocuments" itemscope="" repeat="">
@@ -16986,20 +17692,20 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
               <tr itemprop="similarDocuments" itemscope="" repeat="">
                 <td>
                   <meta content="true" itemprop="isScholar"/>
-                  <meta content="11771144310093235727" itemprop="scholarID"/>
-                  <a href="/scholar/11771144310093235727">
+                  <meta content="5438990929964122017" itemprop="scholarID"/>
+                  <a href="/scholar/5438990929964122017">
                     <span itemprop="scholarAuthors">
-                      Jenkins
+                      Athalia et al.
                     </span>
                   </a>
                 </td>
                 <td>
-                  <time datetime="2011" itemprop="publicationDate">
-                    2011
+                  <time datetime="2024" itemprop="publicationDate">
+                    2024
                   </time>
                 </td>
                 <td itemprop="title">
-                  An Investagative High-Level Design of an Electric Bass Tutoring System Integrating Game Elements
+                  Revolutionizing Piano Practice: A Game-Based Learning Rhythm Game to Motivate and Support Learners
                 </td>
               </tr>
             </tbody>
@@ -17153,11 +17859,108 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                   </p>
                 </td>
               </tr>
+              <tr itemprop="legalEvents" itemscope="" repeat="">
+                <td>
+                  <time datetime="2025-08-04" itemprop="date">
+                    2025-08-04
+                  </time>
+                </td>
+                <td itemprop="code">
+                  FEPP
+                </td>
+                <td itemprop="title">
+                  Fee payment procedure
+                </td>
+                <td>
+                  <p itemprop="attributes" itemscope="" repeat="">
+                    <strong itemprop="label">
+                      Free format text
+                    </strong>
+                    :
+                    <span itemprop="value">
+                      MAINTENANCE FEE REMINDER MAILED (ORIGINAL EVENT CODE: REM.); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY
+                    </span>
+                  </p>
+                </td>
+              </tr>
+              <tr itemprop="legalEvents" itemscope="" repeat="">
+                <td>
+                  <time datetime="2026-01-19" itemprop="date">
+                    2026-01-19
+                  </time>
+                </td>
+                <td itemprop="code">
+                  LAPS
+                </td>
+                <td itemprop="title">
+                  Lapse for failure to pay maintenance fees
+                </td>
+                <td>
+                  <p itemprop="attributes" itemscope="" repeat="">
+                    <strong itemprop="label">
+                      Free format text
+                    </strong>
+                    :
+                    <span itemprop="value">
+                      PATENT EXPIRED FOR FAILURE TO PAY MAINTENANCE FEES (ORIGINAL EVENT CODE: EXP.); ENTITY STATUS OF PATENT OWNER: LARGE ENTITY
+                    </span>
+                  </p>
+                </td>
+              </tr>
+              <tr itemprop="legalEvents" itemscope="" repeat="">
+                <td>
+                  <time datetime="2026-01-19" itemprop="date">
+                    2026-01-19
+                  </time>
+                </td>
+                <td itemprop="code">
+                  STCH
+                </td>
+                <td itemprop="title">
+                  Information on status: patent discontinuation
+                </td>
+                <td>
+                  <p itemprop="attributes" itemscope="" repeat="">
+                    <strong itemprop="label">
+                      Free format text
+                    </strong>
+                    :
+                    <span itemprop="value">
+                      PATENT EXPIRED DUE TO NONPAYMENT OF MAINTENANCE FEES UNDER 37 CFR 1.362
+                    </span>
+                  </p>
+                </td>
+              </tr>
+              <tr itemprop="legalEvents" itemscope="" repeat="">
+                <td>
+                  <time datetime="2026-02-10" itemprop="date">
+                    2026-02-10
+                  </time>
+                </td>
+                <td itemprop="code">
+                  FP
+                </td>
+                <td itemprop="title">
+                  Lapsed due to failure to pay maintenance fee
+                </td>
+                <td>
+                  <p itemprop="attributes" itemscope="" repeat="">
+                    <strong itemprop="label">
+                      Effective date
+                    </strong>
+                    :
+                    <span itemprop="value">
+                      20251212
+                    </span>
+                  </p>
+                </td>
+              </tr>
             </tbody>
           </table>
         </section>
       </article>
     </search-app>
+    <script></script>
     <script src="//www.gstatic.com/feedback/api.js" type="text/javascript"></script>
     <script src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js" type="text/javascript"></script>
     <script type="text/javascript">
@@ -17180,7 +17983,7 @@ Gumbo.HTMLElement{:HTML}:<HTML lang="en">
                 productData: {
                   productVersion: window.version,
                   customData: {
-                    "experiments": "72459301,72474719",
+                    "experiments": "",
                   },
                 },
                 surveyData: requestSurveyCallbackParam.surveyData,

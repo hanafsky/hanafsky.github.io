@@ -90,11 +90,48 @@
 
 
 <!-- Content appended here -->
-<div class="franklin-content"><h1 id="自前のパッケージなど"><a href="#自前のパッケージなど" class="header-anchor">自前のパッケージなど</a></h1>
-<h2 id="coming_soon"><a href="#coming_soon" class="header-anchor">Coming soon?</a></h2>
+<div class="franklin-content"><h1 id="パッケージなど"><a href="#パッケージなど" class="header-anchor">パッケージなど</a></h1>
+<h2 id="ターミナルアプリ"><a href="#ターミナルアプリ" class="header-anchor">ターミナルアプリ</a></h2>
+<h3 id="2画面ファイラー_蔵_kura"><a href="#2画面ファイラー_蔵_kura" class="header-anchor">2画面ファイラー 蔵 Kura</a></h3>
+<p>
+<div style="text-align:center" >
+<a href="/assets/project/kura-preview.gif" class="zoom"><img src="/assets/project/kura-preview.gif" alt="" style="padding:0"></a>
+</div>
+ <div class="blank"></div></p>
+<p>ターミナルで動く、Rust製の2画面ファイラーです。 Vimライクなキーで操作でき、コーディングエージェントの隣で使うことを考えて作っています。</p>
+<ul>
+<li><p><a href="https://hanafsky.com/Kura/">紹介サイト</a></p>
+</li>
+<li><p><a href="https://hanafsky.com/Kura/ja/docs/">ドキュメント（日本語）</a></p>
+</li>
+<li><p><a href="https://github.com/hanafsky/Kura">GitHubリポジトリ</a></p>
+</li>
+<li><p><a href="https://hanafsky.com/Kura/ja/adventure/">ゲームでキーを覚える kura adventure</a></p>
+</li>
+</ul>
+<h4 id="作ったきっかけ"><a href="#作ったきっかけ" class="header-anchor">作ったきっかけ</a></h4>
+<p>以前から2画面ファイラーを愛用しており、windows PCではいくつかあるものの Macではあまり見かけないと思い、作って見た次第です。</p>
+<p>最初は、codex-cliが登場したときにデモで作ってみたアプリで、 一回もコードを見ずにバイブコーディングしたものでした。 そこから機能を足していき、バージョン2.0.0まで育ちました。</p>
+<h4 id="主な機能"><a href="#主な機能" class="header-anchor">主な機能</a></h4>
+<ul>
+<li><p><strong>2画面での操作</strong>: 反対のペインへ1キーでコピー・移動でき、取り消しもできます。ローマ字で日本語のファイル名も探せます。</p>
+</li>
+<li><p><strong>プレビュー</strong>: ソースコード、Markdown、画像、動画、PDF、Office文書を表示できます。</p>
+</li>
+<li><p><strong>git</strong>: 変更のあるファイルだけの表示、差分、worktreeに対応しています。</p>
+</li>
+<li><p><strong>ssh</strong>: 接続先のフォルダをペインで開けます。</p>
+</li>
+<li><p><strong>コーディングエージェントとの連携</strong>: ファイルの参照をエージェントに渡したり、エージェントが変更したファイルを確認したりできます。</p>
+</li>
+</ul>
+<h4 id="インストール"><a href="#インストール" class="header-anchor">インストール</a></h4>
+<p>macOSとLinuxでは、Homebrewでインストールできます。</p>
+<pre><code class="bash hljs">brew install hanafsky/tap/kura</code></pre>
+<p>WindowsではWSL2の中で動きます。 そのほかの入れ方は<a href="https://hanafsky.com/Kura/ja/docs/install/">インストールのページ</a>をご覧ください。</p>
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: February 08, 2024. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 26, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
