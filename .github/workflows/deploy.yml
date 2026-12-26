@@ -3,6 +3,9 @@ on:
   push:
     branches:
       - main
+  pull_request: # ビルドの確認だけ行い、公開はしない
+    branches:
+      - main
 permissions:
   contents: write # gh-pagesブランチへのpushに必要
 jobs:
@@ -37,7 +40,14 @@ jobs:
       run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
     - name: Build site
       run: julia --project=. -e 'using Franklin; optimize(minify=false, clear=true)'
+    # 記事のコードが失敗してもビルドは成功するので、エラーの出力をログに残す
+    - name: List code block errors
+      run: |
+        grep -rlE 'Error' --include='*.out' __site/assets | while read -r f; do
+          echo "::group::$f"; head -c 600 "$f"; echo; echo "::endgroup::"
+        done
     - name: Deploy
+      if: github.event_name == 'push'
       uses: JamesIves/github-pages-deploy-action@v4
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
