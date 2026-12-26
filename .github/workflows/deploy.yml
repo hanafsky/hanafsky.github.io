@@ -8,6 +8,7 @@ on:
       - main
 permissions:
   contents: write # gh-pagesブランチへのpushに必要
+  actions: write  # 古いキャッシュの削除に必要
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -21,6 +22,7 @@ jobs:
         persist-credentials: false
     # generation.mdのSMOTEでimbalanced-learnを使う
     - name: Install Python
+      id: python
       uses: actions/setup-python@v7
       with:
         python-version: '3.12'
@@ -33,6 +35,12 @@ jobs:
       uses: julia-actions/setup-julia@v3
       with:
         version: '1.11'
+    # パッケージとプリコンパイル結果を次回に引き継ぐ
+    # PyCallがPythonの場所を記録するので、Pythonのバージョンごとに分ける
+    - name: Cache Julia packages
+      uses: julia-actions/cache@v3
+      with:
+        cache-name: julia-1.11-python-${{ steps.python.outputs.python-version }}
     # コードハイライトの事前レンダリングに使う
     - name: Install highlight.js
       run: npm install --no-save highlight.js
