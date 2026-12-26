@@ -3,6 +3,6 @@ __site/
 franklin
 franklin.pub
 node_modules/
-Manifest.toml
+_literate/**/Manifest.toml
 blog/blog_template.md
 tips/tips_template.md
