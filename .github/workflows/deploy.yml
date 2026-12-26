@@ -55,7 +55,7 @@ jobs:
       run: julia --project=. -e 'using Franklin; optimize(minify=false, clear=true)'
     # 記事のコードが失敗してもビルドは成功するので、想定外のエラーがあれば公開前に止める
     - name: Check code block errors
-      run: .github/scripts/check_code_errors.sh __site
+      run: bash .github/scripts/check_code_errors.sh __site
     - name: Deploy
       if: github.event_name == 'push'
       uses: JamesIves/github-pages-deploy-action@v4
