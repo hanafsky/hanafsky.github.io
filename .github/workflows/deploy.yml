@@ -8,12 +8,15 @@ on:
       - main
 permissions:
   contents: write # gh-pagesブランチへのpushに必要
+  actions: write  # 古いキャッシュの削除に必要
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     env:
       GKSwstype: "100" # 画面なしの環境でPlotsを使うための設定
       PYTHON: python   # PyCallにsetup-pythonのPythonを使わせる
+      # ランナーのCPUが変わってもキャッシュを使えるよう、共通のCPU向けにコンパイルする
+      JULIA_CPU_TARGET: "haswell,-rdrnd"
     steps:
     - name: Checkout
       uses: actions/checkout@v7
@@ -21,6 +24,7 @@ jobs:
         persist-credentials: false
     # generation.mdのSMOTEでimbalanced-learnを使う
     - name: Install Python
+      id: python
       uses: actions/setup-python@v7
       with:
         python-version: '3.12'
@@ -33,19 +37,25 @@ jobs:
       uses: julia-actions/setup-julia@v3
       with:
         version: '1.11'
+    # パッケージとプリコンパイル結果を次回に引き継ぐ
+    # PyCallがPythonの場所を記録するので、Pythonのバージョンごとに分ける
+    - name: Cache Julia packages
+      uses: julia-actions/cache@v3
+      with:
+        cache-name: julia-1.11-python-${{ steps.python.outputs.python-version }}
     # コードハイライトの事前レンダリングに使う
     - name: Install highlight.js
       run: npm install --no-save highlight.js
+    # Conda.jlが存在を確認するフォルダ。キャッシュには含まれないので作っておく
+    - name: Prepare Conda directory
+      run: mkdir -p ~/.julia/conda/3/x86_64
     - name: Install Julia packages
       run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
     - name: Build site
       run: julia --project=. -e 'using Franklin; optimize(minify=false, clear=true)'
-    # 記事のコードが失敗してもビルドは成功するので、エラーの出力をログに残す
-    - name: List code block errors
-      run: |
-        grep -rlE 'Error' --include='*.out' __site/assets | while read -r f; do
-          echo "::group::$f"; head -c 600 "$f"; echo; echo "::endgroup::"
-        done
+    # 記事のコードが失敗してもビルドは成功するので、想定外のエラーがあれば公開前に止める
+    - name: Check code block errors
+      run: bash .github/scripts/check_code_errors.sh __site
     - name: Deploy
       if: github.event_name == 'push'
       uses: JamesIves/github-pages-deploy-action@v4
