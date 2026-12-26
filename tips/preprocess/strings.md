@@ -38,7 +38,13 @@ first(meros, 10) |> println
 
 ```julia:ex2-preprocess10
 using Awabi
-tokenizer = Sys.iswindows() ? Tokenizer(Dict("dicdir" => "C:\\Program Files (x86)\\MeCab\\dic\\ipadic")) : Tokenizer()
+tokenizer = if Sys.iswindows()
+    Tokenizer(Dict("dicdir" => "C:\\Program Files (x86)\\MeCab\\dic\\ipadic"))
+elseif Sys.isapple()
+    Tokenizer("/opt/homebrew/etc/mecabrc") # Homebrewでインストールした場合
+else
+    Tokenizer()
+end
 
 tokenize(tokenizer, "すもももももももものうち") |> println
 ```

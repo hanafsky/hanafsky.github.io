@@ -1,4 +1,4 @@
-@def title="GoogleTrans.jl"
+@def title="Gumbo.jl"
 @def description="Google Patentsを翻訳"
 @def titleimage="/assets/tips/steam-locomotive-4275398_1280.jpg"
 @def rss_description="![titleimage](/assets/tips/steam-locomotive-4275398_1280.jpg)Google Patentsをスクレイプして翻訳する方法を解説します。"
@@ -149,7 +149,6 @@ graph TD
 
 ```julia:patent5
 using Cascadia
-h = parsehtml(String(r.body)) # hide
 s_claim = Selector(".claims .claim .claim")
 q_claim = eachmatch(s_claim, h.root)
 claim1 = q_claim[1] |> nodeText 
@@ -167,73 +166,8 @@ eachmatch(Selector("""div[id^="CLM-"]"""), h.root)
 
 ## 翻訳する
 
-親切なひとがGoogle翻訳のパッケージを作ってくれていました。
-
-~~~
-<a href="https://github.com/sonicrules1234/GoogleTrans.jl"><img src="https://github-link-card.s3.ap-northeast-1.amazonaws.com/sonicrules1234/GoogleTrans.jl.png" width="460px"></a>
-~~~
-
-READMEをみるとわかりますが、使用例の翻訳言語が"ja"になっていて、いかにも英語の苦手な日本人におあつらえ向きのパッケージです。
-せっかくなので☆を差し上げておきました。試しに何か訳させてみましょう。
-
-```julia:patent6
-using GoogleTrans 
-GoogleTrans.translate("おれは人間をやめるぞ!ジョジョーッ!","en") |> println  
-```
-\prettyshow{patent6}
-
-うまく翻訳できたでしょうか？
-
-\note{
-Google翻訳は優秀なのですが、図.をイチジクと訳すのは、本当にやめてほしいと思います。
-```julia:patent7
-GoogleTrans.translate("Fig. 1 ","ja") |> println  
-```
-\prettyshow{patent7}
-}
-
-
-
-## Pluto.jlでWebアプリ化
-Pluto.jlは[こちら](/tips/pluto)で紹介したように、HTMLインプットを使って簡単にウェブアプリっぽいものを作ることができます。
-
-これまで紹介した機能をPluto.jlでまとめて、[特許翻訳アプリ](/PlutoNotebook/patenttranslator)っぽいものを作ってみました。[^3]
-
-
-
-見た目は下のiframeで表示した通りです。そのままでは動きませんが、右上にある**Edit or run this notebook**
-を押すとクラウド上で動かすことが可能です。binderの仕様上、立ち上がりにはちょっと時間がかかります。
-(Pluto.jlが使える人は自分のPCで動かすこともできます。)
-
-ただ翻訳するだけではつまらないので、特許のpdfのダウンロードリンク、特許に関するメモを自分で書いてダウンロードできる機能を追加しました。
-
-\lineskip
-\iframe{/PlutoNotebook/patenttranslator}
-
-
-[^3]: MITのComputationalthinkingの授業のPlutoノートブックを参考にしています。
-
-### Pluto.jlでhtmlを生成する
-このノートブックでは、請求項の原文と翻訳を表形式で並べて表示しました。
-その際には、htmlをjuliaに書かせる必要があって、少々躓きました。[^4]
-
-
-結果的には、PlutoUI.jlの\marker{HTML関数にdo構文を使ってテキストをぶち込むことで解決できた}ので、紹介しておきます。
-
-```julia:patent8
-using PlutoUI
-@doc(HTML) |> println
-```
-\prettyshow{patent8}
-
-do構文を使った例は、iframeの請求項の下で確認できます。
-
-[^4]: ``md"a=$(a)"``はできても``html"a=$(a)"``はできないし、``md"text1"*md"text2"``もできない。ただし、HypertextLiteral.jlを使うと``@htl"$(a)"``ができるらしい。
-
 ## まとめ
 - Google Patentsのページをパースする方法を紹介した。(HTTP.jl Gumbo.jl Cascadia.jl)
-- Google翻訳をjuliaで実行する方法を紹介した。(GoogleTrans.jl)
-- Plutoノートブック形式で翻訳アプリとしてまとめてみた。(Pluto.jl PlutoUI.jl)
 
 今回は特許を翻訳するという事例での紹介ですが、要素技術は色々つぶしが効くと思います。誰かの参考になれば幸いです。
 

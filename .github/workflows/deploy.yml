@@ -3,48 +3,54 @@ on:
   push:
     branches:
       - main
+  pull_request: # ビルドの確認だけ行い、公開はしない
+    branches:
+      - main
+permissions:
+  contents: write # gh-pagesブランチへのpushに必要
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    env:
+      GKSwstype: "100" # 画面なしの環境でPlotsを使うための設定
+      PYTHON: python   # PyCallにsetup-pythonのPythonを使わせる
     steps:
     - name: Checkout
-      uses: actions/checkout@v2
+      uses: actions/checkout@v7
       with:
         persist-credentials: false
-    # NOTE: Python is necessary for the pre-rendering (minification) step
-    - name: Install python
-      uses: actions/setup-python@v2
+    # generation.mdのSMOTEでimbalanced-learnを使う
+    - name: Install Python
+      uses: actions/setup-python@v7
       with:
-        python-version: '3.8'
-    # NOTE: Here you can install dependencies such as matplotlib if you use
-    # packages such as PyPlot.
+        python-version: '3.12'
     - run: pip install -U imbalanced-learn
-    - name: Install Mecab
-      run: sudo apt install -y mecab mecab-ipadic-utf8
+    # strings.mdの形態素解析でMeCabの辞書を使う
+    - name: Install MeCab
+      run: sudo apt-get update && sudo apt-get install -y mecab mecab-ipadic-utf8
+    # Manifest.tomlを作ったバージョンに合わせる
     - name: Install Julia
-      uses: julia-actions/setup-julia@v1
+      uses: julia-actions/setup-julia@v3
       with:
-        version: '1' 
-    # NOTE
-    #   The steps below ensure that NodeJS and Franklin are loaded then it
-    #   installs highlight.js which is needed for the prerendering step
-    #   (code highlighting + katex prerendering).
-    #   Then the environment is activated and instantiated to install all
-    #   Julia packages which may be required to successfully build your site.
-    #   The last line should be `optimize()` though you may want to give it
-    #   specific arguments, see the documentation or ?optimize in the REPL.
-    - run: julia -e '
-            ENV["GKSwstype"] = "100";
-            using Pkg; Pkg.add(["NodeJS", "Franklin"]);
-            Pkg.add(url="https://github.com/hanafsky/DirectConvolution.jl"); 
-            Pkg.add(url="https://github.com/hanafsky/SavGol.jl"); 
-            using NodeJS; run(`$(npm_cmd()) install highlight.js`);
-            using Franklin;
-            Pkg.activate("."); Pkg.instantiate();
-            optimize(minify=false,clear=true)'
-    - name: Build and Deploy
-      uses: JamesIves/github-pages-deploy-action@releases/v3
+        version: '1.11'
+    # コードハイライトの事前レンダリングに使う
+    - name: Install highlight.js
+      run: npm install --no-save highlight.js
+    - name: Install Julia packages
+      run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
+    - name: Build site
+      run: julia --project=. -e 'using Franklin; optimize(minify=false, clear=true)'
+    # 記事のコードが失敗してもビルドは成功するので、エラーの出力をログに残す
+    - name: List code block errors
+      run: |
+        grep -rlE 'Error' --include='*.out' __site/assets | while read -r f; do
+          echo "::group::$f"; head -c 600 "$f"; echo; echo "::endgroup::"
+        done
+    - name: Deploy
+      if: github.event_name == 'push'
+      uses: JamesIves/github-pages-deploy-action@v4
       with:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        BRANCH: gh-pages
-        FOLDER: __site
+        token: ${{ secrets.GITHUB_TOKEN }}
+        branch: gh-pages
+        folder: __site
+        clean-exclude: CNAME # 独自ドメインの設定を残す
