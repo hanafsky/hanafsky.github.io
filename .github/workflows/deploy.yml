@@ -36,13 +36,13 @@ jobs:
     - name: Install Julia
       uses: julia-actions/setup-julia@v3
       with:
-        version: '1.11'
+        version: '1.13'
     # パッケージとプリコンパイル結果を次回に引き継ぐ
     # PyCallがPythonの場所を記録するので、Pythonのバージョンごとに分ける
     - name: Cache Julia packages
       uses: julia-actions/cache@v3
       with:
-        cache-name: julia-1.11-python-${{ steps.python.outputs.python-version }}
+        cache-name: julia-1.13-python-${{ steps.python.outputs.python-version }}
     # コードハイライトの事前レンダリングに使う
     - name: Install highlight.js
       run: npm install --no-save highlight.js
