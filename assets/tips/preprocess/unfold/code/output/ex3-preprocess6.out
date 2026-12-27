@@ -1,8 +1,8 @@
-```
-sparse(A)
+```julia
+sparse(A::Union{AbstractVector, AbstractMatrix})
 ```
 
-Convert an AbstractMatrix `A` into a sparse matrix.
+Convert a vector or matrix `A` into a sparse array. Numerical zeros in `A` are turned into structural zeros.
 
 # Examples
 
@@ -18,9 +18,20 @@ julia> sparse(A)
  1.0   ⋅    ⋅
   ⋅   1.0   ⋅
   ⋅    ⋅   1.0
+
+julia> [1.0, 0.0, 1.0]
+3-element Vector{Float64}:
+ 1.0
+ 0.0
+ 1.0
+
+julia> sparse([1.0, 0.0, 1.0])
+3-element SparseVector{Float64, Int64} with 2 stored entries:
+  [1]  =  1.0
+  [3]  =  1.0
 ```
 
-```
+```julia
 sparse(I, J, V,[ m, n, combine])
 ```
 

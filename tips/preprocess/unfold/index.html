@@ -197,11 +197,11 @@ first(unfold_df,<span class="hljs-number">10</span>) |&gt; println</code></pre>
 <p>juliaではビルトインモジュールの<code>SparseArrays.jl</code>の<code>sparse</code>を使えば、スパース行列を利用することが可能です。 利用方法を確認してみましょう。</p>
 <pre><code class="julia hljs"><span class="hljs-keyword">using</span> SparseArrays
 print(<span class="hljs-meta">@doc</span> sparse)</code></pre>
-<div class="code-output"><pre><code class="plaintext hljs">```
-sparse(A)
+<div class="code-output"><pre><code class="plaintext hljs">```julia
+sparse(A::Union{AbstractVector, AbstractMatrix})
 ```
 
-Convert an AbstractMatrix `A` into a sparse matrix.
+Convert a vector or matrix `A` into a sparse array. Numerical zeros in `A` are turned into structural zeros.
 
 # Examples
 
@@ -217,9 +217,20 @@ julia&gt; sparse(A)
  1.0   ⋅    ⋅
   ⋅   1.0   ⋅
   ⋅    ⋅   1.0
+
+julia&gt; [1.0, 0.0, 1.0]
+3-element Vector{Float64}:
+ 1.0
+ 0.0
+ 1.0
+
+julia&gt; sparse([1.0, 0.0, 1.0])
+3-element SparseVector{Float64, Int64} with 2 stored entries:
+  [1]  =  1.0
+  [3]  =  1.0
 ```
 
-```
+```julia
 sparse(I, J, V,[ m, n, combine])
 ```
 
@@ -317,7 +328,7 @@ sp_data=sparse(cnt_df.id, cnt_df.people_num, cnt_df.rsv_cnt,length(levels(cnt_df
 
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: December 26, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 27, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
