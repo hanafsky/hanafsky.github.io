@@ -23,6 +23,27 @@
 
 <item>
   <title>
+    <![CDATA[  格子ボルツマン法  ]]>
+  </title>
+  <link> https://hanafsky.github.io/tips/lbm/index.html </link>
+  <guid> https://hanafsky.github.io/tips/lbm/index.html </guid>
+  <description>
+    <![CDATA[  <img src="https://hanafsky.github.io/assets/tips/lbm/baffled_stream.jpg" alt="titleimage" />AIに作らせた3次元モデルの流れを、LatticeBoltzmann.jlの短いコードで計算します。  ]]>
+  </description>  
+    
+  <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Kei Hanafusa</atom:name>
+  </atom:author>
+    
+  <category> julia </category>
+      
+</item>
+
+<item>
+  <title>
     <![CDATA[  Gumbo.jl  ]]>
   </title>
   <link> https://hanafsky.github.io/tips/patent/index.html </link>
