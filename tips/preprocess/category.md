@@ -37,8 +37,9 @@ customer_df = @chain customer_url begin
 first(customer_df,10) |> println
 ```
 カテゴリ型のマスターデータには、Rの場合と同じく、levels関数でアクセスできます。
+levels関数はカテゴリ型の値を返すので、``unwrap``で中の値を取り出して表示しています。
 ```!
-@show levels(customer_df.sex_c)
+@show unwrap.(levels(customer_df.sex_c))
 ```
 カテゴリ型のインデックスを取得するには``refs``というフィールドを取得すれば、閲覧可能です。
 ただし、UInt型なので、Int型に変換して見やすくしています。
