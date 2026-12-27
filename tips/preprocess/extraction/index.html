@@ -275,9 +275,9 @@ println(first(testdf))</code></pre>
 <pre><code class="julia hljs"><span class="hljs-meta">@time</span> testdf[:,[<span class="hljs-string">&quot;a%&quot;</span>,<span class="hljs-string">&quot;b(m/s)&quot;</span>]]
 println()
 <span class="hljs-meta">@time</span> testdf[!,[<span class="hljs-string">&quot;a%&quot;</span>,<span class="hljs-string">&quot;b(m/s)&quot;</span>]]</code></pre>
-<div class="code-output"><pre><code class="plaintext hljs">  0.006733 seconds (6.73 k allocations: 1.886 MiB, 95.63% compilation time)
+<div class="code-output"><pre><code class="plaintext hljs">  0.006449 seconds (6.73 k allocations: 1.886 MiB, 94.57% compilation time)
 
-  0.000038 seconds (22 allocations: 1.266 KiB)
+  0.000041 seconds (22 allocations: 1.266 KiB)
 </code></pre></div></div></div>
 <h4 id="select_関数"><a href="#select_関数" class="header-anchor">select 関数</a></h4>
 <p>列を抽出するには、select 関数も利用できます。</p>
