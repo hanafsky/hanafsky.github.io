@@ -1,0 +1,105 @@
+/* 記事の部品（見出し、箇条書き、枠、脚注、目次、引用、前後の記事）。
+   franklin.css と extra.css を上書きするので、必ず最後に読み込む */
+
+/* ---- 土台: 入れ子の箇条書き、枠、脚注 ---- */
+.franklin-content ul ul { margin: .3em 0 .3em .2em; padding: 0 0 0 1.5em; border: 0; background: none; box-shadow: none; font-size: 1em; }
+.franklin-content ul > li { position: relative; }
+.franklin-content ul > li::before { margin-left: 0; }
+.franklin-content ul li p { margin: 0; }
+.franklin-content :is(.note,.success,.warning,.danger,.compat) .content > :first-child { margin-top: 0; }
+.franklin-content :is(.note,.success,.warning,.danger,.compat) .content > :last-child { margin-bottom: 0; }
+.franklin-content :is(.note,.success,.warning,.danger,.compat) .content { line-height: 1.7; }
+.franklin-content table.fndef { display: block; border: 0; }
+.franklin-content table.fndef tbody { display: block; }
+.franklin-content table.fndef tr { display: flex; border: 0; }
+.franklin-content table.fndef td { display: block; border: 0; }
+.franklin-content table.fndef td.fndef-content { flex: 1; width: auto; min-width: 0; padding: 0; overflow-wrap: anywhere; }
+.franklin-content table.fndef td.fndef-backref { flex: none; padding: 0; }
+.franklin-content table.fndef:target, .franklin-content sup:target { background-color: #fff3c4; }
+.franklin-content sup[id^="fnref"] { font-size: 12px; }
+.franklin-content :is(.note,.success,.warning,.danger,.compat) .content .hljs { background: #fff; }
+.franklin-content ul > li:empty, .franklin-content ul > li:has(> p:only-child:empty) { display: none; }
+
+/* ---- H2〜H4、箇条書き、枠、脚注 ---- */
+.franklin-content { --flower: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-34 -34 68 68'%3E%3Cdefs%3E%3Cpath id='p' d='M0 -2.5C-10.2 -8.8 -18.5 -20.2 -7.8 -31L0 -25L7.8 -31C18.5 -20.2 10.2 -8.8 0 -2.5Z'/%3E%3C/defs%3E%3Cuse href='%23p' fill='%23389826'/%3E%3Cuse href='%23p' fill='%239558B2' transform='rotate(90)'/%3E%3Cuse href='%23p' fill='%234063D8' transform='rotate(180)'/%3E%3Cuse href='%23p' fill='%23CB3C33' transform='rotate(270)'/%3E%3C/svg%3E");
+  --petal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-19 -19 38 38'%3E%3Cpath transform='rotate(40) translate(0 16.75)' d='M0 -2.5C-10.2 -8.8 -18.5 -20.2 -7.8 -31L0 -25L7.8 -31C18.5 -20.2 10.2 -8.8 0 -2.5Z'/%3E%3C/svg%3E"); }
+.franklin-content h2 { margin: 2.8em 0 1em; padding: 0 0 0 40px; border: 0; background: none; color: #2d3033; font-size: calc(13px + .625rem); line-height: 1.5; }
+.franklin-content h2::before { content: ""; position: absolute; top: .75em; left: 0; width: 28px; height: 28px; background: var(--flower) center / contain no-repeat; transform: translateY(-50%); }
+.franklin-content h3 { margin: 2.3em 0 .8em; padding: 0 0 0 24px; color: #2d3033; font-size: calc(8px + .69rem); line-height: 1.5; }
+.franklin-content h3::after { position: absolute; top: .75em; left: 1px; width: 18px; height: 18px; background: #e88f9d; -webkit-mask: var(--petal) center / contain no-repeat; mask: var(--petal) center / contain no-repeat; transform: translateY(-50%); }
+.franklin-content h4 { margin: 1.8em 0 .6em; padding: 0; color: #55595c; font-size: max(17px, 1rem); }
+.franklin-content h4::before { content: none; }
+
+.franklin-content ul { margin: 1.4em 0; padding: 1.1em 1.4em 1.1em 3em; border: 1px solid #ece7e5; border-radius: 14px; background: linear-gradient(150deg, #fff 55%, #fdf0f2); box-shadow: none; font-size: max(16px, .93rem); font-weight: 400; line-height: 1.7; }
+.franklin-content ul > li + li { margin-top: .45em; }
+.franklin-content ul > li::before { content: ""; top: .925em; left: -1.65em; width: 17px; height: 17px; transform: translateY(-50%); background: #389826; -webkit-mask: var(--petal) center / contain no-repeat; mask: var(--petal) center / contain no-repeat; }
+.franklin-content ul > li:nth-child(4n+2)::before { background: #CB3C33; }
+.franklin-content ul > li:nth-child(4n+3)::before { background: #9558B2; }
+.franklin-content ul > li:nth-child(4n)::before { background: #4063D8; }
+
+.franklin-content :is(.note,.success,.warning,.danger,.compat) { width: auto; margin: 1.8em 0; padding: 1em 1.3em 1.2em; border: 1px solid var(--l); border-radius: 14px; background: var(--b); color: #3d4144; }
+.franklin-content :is(.note,.success,.warning,.danger,.compat) .title { margin-bottom: .35em; padding: 0; background: none; color: var(--c); font-size: max(16px, .93rem); font-weight: 700; line-height: 1.7; text-align: left; }
+.franklin-content :is(.note,.success,.warning,.danger,.compat) .content { padding: 0; font-size: max(16px, .93rem); }
+.note    { --b: #f8f4fb; --l: #e2d3ea; --c: #7b3f99; }
+.success { --b: #f2f9f0; --l: #cde5c7; --c: #2c7a1d; }
+.warning { --b: #fffbea; --l: #f0e2ab; --c: #7a5b00; }
+.danger  { --b: #fdf3f2; --l: #f1cfcc; --c: #b52f27; }
+.compat  { --b: #f1f4fd; --l: #cdd7f5; --c: #3152bd; }
+
+.franklin-content table.fndef { margin: 0 0 .5em; }
+.franklin-content table.fndef:not(.fndef + .fndef) { margin-top: 2.6em; }
+.franklin-content table.fndef:not(.fndef + .fndef)::before { content: ""; display: block; height: 20px; margin-bottom: 1em; background: var(--flower) center / 20px no-repeat, linear-gradient(#e5dedc, #e5dedc) left / calc(50% - 22px) 1px no-repeat, linear-gradient(#e5dedc, #e5dedc) right / calc(50% - 22px) 1px no-repeat; }
+.franklin-content table.fndef:not(:has(+ .fndef)) { margin-bottom: 2em; }
+.franklin-content table.fndef td.fndef-backref { width: 2.6em; font-size: max(14px, .75rem); line-height: 1.7; }
+.franklin-content table.fndef td.fndef-content { color: #55595c; font-size: max(14px, .75rem); line-height: 1.7; }
+.franklin-content sup[id^="fnref"] a, .franklin-content td.fndef-backref a { color: #8a4aa8; font-weight: 700; }
+
+/* ---- 本文の行間 ---- */
+.franklin-content p, .franklin-content li, .franklin-content td { line-height: 1.85; }
+.franklin-content .prev-next-link p, .franklin-content .card p { line-height: 1.6; }
+
+/* ---- 目次 ---- */
+.franklin-toc { display: block; margin: 2em 0; padding: 1.2em 1.5em 1.3em; border: 1px solid #ece7e5; border-radius: 14px; background: linear-gradient(150deg, #fff 55%, #fdf0f2); font-size: .94em; font-weight: 400; }
+.franklin-toc::before { display: block; margin-bottom: .35em; padding: 0; color: #3d4144; font-family: yozakura, "Noto Sans JP", sans-serif; font-size: 1.5em; font-weight: 400; line-height: 1.5; }
+.franklin-toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; }
+.franklin-toc > ol > li { position: relative; margin: .25em 0; padding-left: 1.9em; counter-increment: toc; font-weight: 700; }
+.franklin-toc > ol > li::before { content: counter(toc); position: absolute; left: .2em; color: #8a4aa8; font-weight: 700; }
+.franklin-toc li ol { margin: 0 0 .5em; }
+.franklin-toc li ol li { position: relative; margin: 0; padding-left: 1.1em; font-size: .94em; font-weight: 400; }
+.franklin-toc li ol li::before { content: ""; position: absolute; top: .85em; left: 0; width: 6px; height: 1px; background: #e88f9d; }
+.franklin-content .franklin-toc li { line-height: 1.75; }
+.franklin-content .franklin-toc a { color: #3d4144; }
+.franklin-content .franklin-toc a:hover { color: #8a4aa8; }
+
+/* ---- 引用 ---- */
+.franklin-content blockquote:not(.twitter-tweet) { position: relative; margin: 1.6em 0; padding: .9em 1.3em .9em 3.2em; border: 0; border-radius: 14px; background: #faf7f6; color: #55595c; font-size: .94em; font-style: normal; }
+.franklin-content blockquote:not(.twitter-tweet)::before { content: "\201C"; position: absolute; top: .22em; left: .32em; color: #e88f9d; font-family: Georgia, serif; font-size: 3.2em; line-height: 1; }
+.franklin-content blockquote p { display: block; margin: 0; }
+.franklin-content blockquote:has(+ blockquote, + p:empty + blockquote) { margin-bottom: 0; padding-bottom: .4em; border-radius: 14px 14px 0 0; }
+.franklin-content :is(blockquote + blockquote, blockquote + p:empty + blockquote) { margin-top: 0; padding-top: .4em; border-radius: 0 0 14px 14px; }
+.franklin-content :is(blockquote + blockquote, blockquote + p:empty + blockquote):has(+ blockquote, + p:empty + blockquote) { border-radius: 0; }
+.franklin-content :is(blockquote + blockquote, blockquote + p:empty + blockquote)::before { content: none !important; }
+.franklin-content blockquote + p:empty { display: none; }
+
+/* ---- 前後の記事 ---- */
+.franklin-content .prev-next-link { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 2.4em 0; box-shadow: none; }
+.franklin-content .prev-next-link a, .franklin-content .prev-next-link a:first-child { position: relative; padding: 14px 20px 16px 46px; border: 1px solid #ece7e5; border-radius: 14px; background: #fff; color: #3d4144; text-align: left; text-decoration: none; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.franklin-content .prev-next-link a.next-link { grid-column: 2; padding: 14px 46px 16px 20px; text-align: right; }
+.franklin-content .prev-next-link a:hover, .franklin-content .prev-next-link a:focus-visible { border-color: #f0b7c0; background: #fff; box-shadow: 0 10px 24px rgba(90, 50, 60, .13); transform: translateY(-3px); }
+.franklin-content .prev-next-link a::before { content: ""; position: absolute; top: 50%; left: 20px; width: 9px; height: 9px; border: solid #e88f9d; border-width: 0 0 2px 2px; transform: translateY(-50%) rotate(45deg); }
+.franklin-content .prev-next-link a.next-link::before { right: 20px; left: auto; transform: translateY(-50%) rotate(225deg); }
+.franklin-content .prev-next-link p { margin: 0; font-size: max(15px, .8rem); font-weight: 700; }
+.franklin-content .prev-next-link p.prev-next-label { margin: 0 0 2px; color: #75797c; font-size: max(12px, .64rem); font-weight: 400; }
+@media (max-width: 599px) {
+  .franklin-content .prev-next-link { grid-template-columns: 1fr; gap: 12px; }
+  .franklin-content .prev-next-link a.next-link { grid-column: 1; }
+}
+
+/* ---- 横にはみ出す数式とコード ---- */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .2em 0; }
+.franklin-content :not(pre) > code { overflow-wrap: anywhere; }
+
+/* ---- H1: 桜の帯 ---- */
+.franklin-content h1 { margin: 1.2em 0 1.4em; padding: 1.1em 4.2em 1.1em 1.1em; overflow: hidden; border: 0; border-radius: 16px; background: linear-gradient(105deg, #fdeef1 20%, #fff7f5); color: #3d4144; font-size: calc(17px + .625rem); line-height: 1.5; }
+.franklin-content h1::after { content: ""; position: absolute; right: -22px; bottom: -30px; width: 132px; height: 132px; background: var(--flower) center / contain no-repeat; opacity: .2; transform: rotate(18deg); }
+@media (max-width: 480px) { .franklin-content h1 { padding: 1em 2.6em 1.2em .9em; font-size: 24px; } .franklin-content h1::after { right: -26px; bottom: -34px; width: 108px; height: 108px; } }
