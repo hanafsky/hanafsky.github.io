@@ -19,6 +19,7 @@
 <link rel="icon" href="/assets/favicon.ico">
 <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/earlyaccess/notosansjp.css" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
 
 <!--[if IE ]>
@@ -46,9 +47,9 @@
       <nav id="site-nav" class="greedy-nav">
         <a class="site-title" href="/">Hanafsky.com</a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/blog/" >Blog</a></li>
           <li class="masthead__menu-item"><a href="/project/" >Projects</a></li>
+          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/about/">About</a></li>
         </ul>
         <button class="greedy-nav__toggle hidden" type="button">
@@ -77,8 +78,9 @@
             <ul class="author__urls social-icons">
               <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
                 <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name">Osaka, Japan</span></li>
-              <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+              <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
               <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+              <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
             </ul>
           </div>
 
@@ -107,25 +109,13 @@
 <p>データ解析やシミュレーションなどの科学技術計算には長年pythonを利用していましたが、 実行速度に限界を感じ、2018年以降はjulia言語のお世話になっています。</p>
 <p>ここではjulia言語の利用中に得た気づきなどをシェアします。</p>
 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/tips/&text=julia言語に関するトピックまとめ&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/tips/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/tips/&title=julia言語に関するトピックまとめ"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/tips/&title=julia言語に関するトピックまとめ"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/tips/&text=julia言語に関するトピックまとめ" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/tips/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/tips/&title=julia言語に関するトピックまとめ" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/tips/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 
 <h2 id="インストール方法"><a href="#インストール方法" class="header-anchor">インストール方法</a></h2>
@@ -134,72 +124,86 @@
 <iframe width="560" height="315" src="https://www.youtube.com/embed/OOjKEgbt8AI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <h2 id="トピック"><a href="#トピック" class="header-anchor">トピック</a></h2>
-<div class="cards"><div class="row"><div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/lbm/baffled_stream.jpg" alt="No image"></p>  </p>
-<div class="title">格子ボルツマン法</div>
-<div class="vitae">27 Dec 2026</div>
-<div class="description">AIと短いコードで流体計算</div>
-<p><button class="button" onclick="location.href='/tips/lbm'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/agriculture.jpg" alt="No image"></p>  </p>
-<div class="title">Project.toml</div>
-<div class="vitae">3 Oct 2021</div>
-<div class="description">Project環境を作るメリット</div>
-<p><button class="button" onclick="location.href='/tips/project'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/preprocess.jpg" alt="No image"></p>  </p>
-<div class="title">DataFrames.jl</div>
-<div class="vitae">30 May 2021</div>
-<div class="description">juliaで前処理大全</div>
-<p><button class="button" onclick="location.href='/tips/preprocess'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/steam-locomotive-4275398_1280.jpg" alt="No image"></p>  </p>
-<div class="title">Gumbo.jl</div>
-<div class="vitae">28 Apr 2021</div>
-<div class="description">Google Patentsを翻訳</div>
-<p><button class="button" onclick="location.href='/tips/patent'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/smooth-3221868_640.jpg" alt="No image"></p>  </p>
-<div class="title">Savitzky-Golay</div>
-<div class="vitae">5 Apr 2021</div>
-<div class="description">ノイジーなデータの微分</div>
-<p><button class="button" onclick="location.href='/tips/savgol'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/pluto-5962694_640.jpg" alt="No image"></p>  </p>
-<div class="title">Pluto.jl</div>
-<div class="vitae">3 Apr 2021</div>
-<div class="description">リアクティブなノートブック</div>
-<p><button class="button" onclick="location.href='/tips/pluto'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/money-franklin.jpg" alt="No image"></p>  </p>
-<div class="title">Franklin.jl</div>
-<div class="vitae">2 Apr 2021</div>
-<div class="description">静的サイトジェネレーター</div>
-<p><button class="button" onclick="location.href='/tips/franklin'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/tips/startup.jpg" alt="No image"></p>  </p>
-<div class="title">startup.jl</div>
-<div class="vitae">1 Apr 2021</div>
-<div class="description">julia起動時の初期設定</div>
-<p><button class="button" onclick="location.href='/tips/startup'">読む</button></p></div></div></div></div></div>
+<div class="cards"><div class="row">
+<div class="column feature"><a class="card" href="/tips/lbm/">
+  <span class="card-img"><img src="/assets/tips/lbm/baffled_stream.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">27 Dec 2026</span>
+    <span class="card-title">格子ボルツマン法</span>
+    <span class="card-text">AIと短いコードで流体計算</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/project/">
+  <span class="card-img"><img src="/assets/tips/agriculture.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">3 Oct 2021</span>
+    <span class="card-title">Project.toml</span>
+    <span class="card-text">Project環境を作るメリット</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/preprocess/">
+  <span class="card-img"><img src="/assets/tips/preprocess.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">30 May 2021</span>
+    <span class="card-title">DataFrames.jl</span>
+    <span class="card-text">juliaで前処理大全</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/patent/">
+  <span class="card-img"><img src="/assets/tips/steam-locomotive-4275398_1280.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">28 Apr 2021</span>
+    <span class="card-title">Gumbo.jl</span>
+    <span class="card-text">Google Patentsを翻訳</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/savgol/">
+  <span class="card-img"><img src="/assets/tips/smooth-3221868_640.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">5 Apr 2021</span>
+    <span class="card-title">Savitzky-Golay</span>
+    <span class="card-text">ノイジーなデータの微分</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/pluto/">
+  <span class="card-img"><img src="/assets/tips/pluto-5962694_640.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">3 Apr 2021</span>
+    <span class="card-title">Pluto.jl</span>
+    <span class="card-text">リアクティブなノートブック</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/franklin/">
+  <span class="card-img"><img src="/assets/tips/money-franklin.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">2 Apr 2021</span>
+    <span class="card-title">Franklin.jl</span>
+    <span class="card-text">静的サイトジェネレーター</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/tips/startup/">
+  <span class="card-img"><img src="/assets/tips/startup.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">1 Apr 2021</span>
+    <span class="card-title">startup.jl</span>
+    <span class="card-text">julia起動時の初期設定</span>
+  </span>
+</a></div>
+</div></div>
 
 <p>
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/tips/&text=julia言語に関するトピックまとめ&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/tips/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/tips/&title=julia言語に関するトピックまとめ"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/tips/&title=julia言語に関するトピックまとめ"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/tips/&text=julia言語に関するトピックまとめ" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/tips/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/tips/&title=julia言語に関するトピックまとめ" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/tips/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
   <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button> </p>
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: December 27, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 28, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
@@ -214,8 +218,9 @@
         <div class="page__footer-follow">
           <ul class="social-icons">
             <li><strong>Follow:</strong></li>
-            <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+            <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
             <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
           </ul>
         </div>
         <div class="page__footer-copyright">&copy; Kei Hanafusa. Powered by <a href="https://github.com/tlienart/Franklin.jl">Franklin</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>

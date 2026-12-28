@@ -21,6 +21,7 @@
 <link rel="icon" href="/assets/favicon.ico">
 <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/earlyaccess/notosansjp.css" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
 
 <!--[if IE ]>
@@ -48,9 +49,9 @@
       <nav id="site-nav" class="greedy-nav">
         <a class="site-title" href="/">Hanafsky.com</a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/blog/" >Blog</a></li>
           <li class="masthead__menu-item"><a href="/project/" >Projects</a></li>
+          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/about/">About</a></li>
         </ul>
         <button class="greedy-nav__toggle hidden" type="button">
@@ -79,8 +80,9 @@
             <ul class="author__urls social-icons">
               <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
                 <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name">Osaka, Japan</span></li>
-              <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+              <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
               <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+              <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
             </ul>
           </div>
 
@@ -109,25 +111,13 @@
 <div class="date">27 Dec 2026</div>
 <p><div class="titleimage"><img src="/assets/tips/lbm/baffled_stream.jpg" alt="" >
 <div style="text-align:right; font-size:small; color:grey">(src=LatticeBoltzmann.jlで計算した、じゃま板付きの管の流線)</div></div> 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/tips/lbm/&text=AIに形を作らせて、juliaで流れを計算する&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/tips/lbm/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/tips/lbm/&title=AIに形を作らせて、juliaで流れを計算する"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/tips/lbm/&title=AIに形を作らせて、juliaで流れを計算する"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/lbm/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/tips/lbm/&text=AIに形を作らせて、juliaで流れを計算する" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/tips/lbm/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/tips/lbm/&title=AIに形を作らせて、juliaで流れを計算する" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/lbm/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/tips/lbm/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 </p>
 <p>上の絵は、4枚のじゃま板が付いた管の中の流れです。 管の形は、日本語で頼んでAIに作らせました。 その形をjuliaで読み込んで流れを計算するコードは、<span class="marker"> 空行を除いて15行ほど</span>です。</p>
@@ -375,25 +365,13 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo>+</mo><msub><mi mathvariant="bold">c</mi><mi>i</mi></msub><mo separator="true">,</mo><mtext> </mtext><mi>t</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><msub><mi>f</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo separator="true">,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>−</mo><mfrac><mn>1</mn><mi>τ</mi></mfrac><mo fence="true">(</mo><msub><mi>f</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo separator="true">,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>−</mo><msubsup><mi>f</mi><mi>i</mi><mrow><mi>e</mi><mi>q</mi></mrow></msubsup><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo separator="true">,</mo><mi>t</mi><mo stretchy="false">)</mo><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">f_i(\mathbf{x}+\mathbf{c}_i,\, t+1) = f_i(\mathbf{x},t) - \frac{1}{\tau}\Bigl(f_i(\mathbf{x},t) - f_i^{eq}(\mathbf{x},t)\Bigr)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:-0.10764em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathbf">x</span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.80952em;vertical-align:-0.19444em;"></span><span class="mord"><span class="mord"><span class="mord mathbf">c</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:-0.10764em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathbf">x</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:2.00744em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.32144em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1132em;">τ</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mopen"><span class="delimsizing size2">(</span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:-0.10764em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathbf">x</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:1.80002em;vertical-align:-0.65002em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7822999999999999em;"><span style="top:-2.4231360000000004em;margin-left:-0.10764em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span><span style="top:-3.180908em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">e</span><span class="mord mathnormal mtight" style="margin-right:0.03588em;">q</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.276864em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathbf">x</span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mord mathnormal">t</span><span class="mclose">)</span><span class="mclose"><span class="delimsizing size2">)</span></span></span></span></span></span>
 <p>流れが遅く、変化がゆるやかなとき、この式の解はナビエ・ストークス方程式の解に近づくことが知られています。 なお、この記事の計算では、BGK近似の代わりに、緩和時間を2つ使うTRTという衝突のモデルを使っています。</p>
 <p> <p style="text-align:right">  めでたしめでたし </p> 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/tips/lbm/&text=AIに形を作らせて、juliaで流れを計算する&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/tips/lbm/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/tips/lbm/&title=AIに形を作らせて、juliaで流れを計算する"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/tips/lbm/&title=AIに形を作らせて、juliaで流れを計算する"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/lbm/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/tips/lbm/&text=AIに形を作らせて、juliaで流れを計算する" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/tips/lbm/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/tips/lbm/&title=AIに形を作らせて、juliaで流れを計算する" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/lbm/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/tips/lbm/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
   <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button> </p>
     <script src="https://utteranc.es/client.js"
@@ -407,7 +385,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: December 27, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 28, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
@@ -422,8 +400,9 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
         <div class="page__footer-follow">
           <ul class="social-icons">
             <li><strong>Follow:</strong></li>
-            <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+            <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
             <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
           </ul>
         </div>
         <div class="page__footer-copyright">&copy; Kei Hanafusa. Powered by <a href="https://github.com/tlienart/Franklin.jl">Franklin</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>

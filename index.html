@@ -9,6 +9,7 @@
   <head>
     <meta charset="utf-8">
     <title>Hanafsky.com</title>
+    <meta name="description" content="Kei Hanafusaのブログ。日々の記録、自作のアプリ、Julia言語のことを書いています。">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>
       document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
@@ -17,7 +18,9 @@
     <link rel="stylesheet" href="/css/minimal-mistakes.css">
     <link rel="stylesheet" href="/css/franklin.css">
     <link rel="stylesheet" href="/css/extra.css">
-    <link rel="icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/earlyaccess/notosansjp.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css">
+    <link rel="icon" href="/assets/favicon.ico">
     
     <!--[if IE ]>
       <style>
@@ -37,16 +40,16 @@
     <!-- insert favicons. use https://realfavicongenerator.net/ -->
     <!-- end custom head snippets -->
   </head>
-<body class="layout--splash">
+<body class="layout--splash home">
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <a class="site-title" href="/">Hanafsky.com</a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/blog/" >Blog</a></li>
           <li class="masthead__menu-item"><a href="/project/" >Projects</a></li>
+          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/about/">About</a></li>
         </ul>
         <button class="greedy-nav__toggle hidden" type="button">
@@ -61,85 +64,80 @@
 
 
 <div class="initial-content">
-  <div class="page__hero--overlay"
-    style="background-color: #5e616c; background-image: url('/assets/design/homepage.png');">
-    <div class="wrapper">
-      <h1 id="page-title" class="page__title" itemprop="headline">Hanafsky.com</h1>
-      <p class="page__lead">A simple website <br> developed by Kei Hanafusa.</p>
+  <div class="hero">
+    <div class="hero__text">
+      <h1 id="page-title" class="hero__title">Hanafsky.com</h1>
+      <p class="hero__lead">作って、試して、書きとめる。</p>
     </div>
+    <div class="hero__photo"></div>
   </div>
 
   <div id="main" role="main">
-    <article class="splash" itemscope itemtype="https://schema.org/CreativeWork">
-      <meta itemprop="description" content="A flexible two-column Jekyll theme. Perfect for building personal sites, blogs, and portfolios. Latest release v4.16.4">
-      <section class="page__content" itemprop="text">
-        <div class="feature__wrapper">
-          <div class="feature__item">
-            <div class="archive__item">
-              <div class="archive__item-teaser">
-                <img src="/assets/design/julia.png" alt="Julia Tips" />
-              </div>
-              <div class="archive__item-body">
-                <h2 class="archive__item-title">Julia Tips</h2>
-                <div class="archive__item-excerpt">
-                  <p>julia言語に関連すること</p>
-                </div>
-                <p><a href="/tips/" class="btn btn--primary">Learn more</a></p>
-              </div>
-            </div>
-          </div>
-          <div class="feature__item">
-            <div class="archive__item">
-              <div class="archive__item-teaser">
-                <img src="/assets/design/blog.png" alt="Blog" />
-              </div>
-              <div class="archive__item-body">
-                <h2 class="archive__item-title">Blog</h2>
-                <div class="archive__item-excerpt">
-                  <p>julia言語以外のこと</p>
-                </div>
-                <p><a href="/blog/" class="btn btn--primary">Learn more</a></p>
-              </div>
-            </div>
-          </div>
-          <div class="feature__item">
-            <div class="archive__item">
-              <div class="archive__item-teaser">
-                <img src="/assets/design/Project.png" alt="Projects" />
-              </div>
-              <div class="archive__item-body">
-                <h2 class="archive__item-title">Projects</h2>
-                <div class="archive__item-excerpt">
-                  <p>自作のパッケージなど</p>
-                </div>
-                <p><a href="/project/" class="btn btn--primary">Learn more</a></p>
-              </div>
-            </div>
-          </div>
-        </div>
+    <article class="splash">
+      <section class="page__content">
+        <div class="cards cards--section"><div class="row">
+          <div class="column"><a class="card card--section card--blog" href="/blog/">
+            <span class="card-img"><svg class="motif" viewBox="-34 -34 68 68" aria-hidden="true"><path fill="#389826" transform="rotate(0) translate(0 -2.5)" d="M0 0C-10.2 -6.3 -18.5 -17.7 -7.8 -28.5L0 -22.5L7.8 -28.5C18.5 -17.7 10.2 -6.3 0 0Z"/><path fill="#9558B2" transform="rotate(90) translate(0 -2.5)" d="M0 0C-10.2 -6.3 -18.5 -17.7 -7.8 -28.5L0 -22.5L7.8 -28.5C18.5 -17.7 10.2 -6.3 0 0Z"/><path fill="#4063D8" transform="rotate(180) translate(0 -2.5)" d="M0 0C-10.2 -6.3 -18.5 -17.7 -7.8 -28.5L0 -22.5L7.8 -28.5C18.5 -17.7 10.2 -6.3 0 0Z"/><path fill="#CB3C33" transform="rotate(270) translate(0 -2.5)" d="M0 0C-10.2 -6.3 -18.5 -17.7 -7.8 -28.5L0 -22.5L7.8 -28.5C18.5 -17.7 10.2 -6.3 0 0Z"/></svg></span>
+            <span class="card-body">
+              <span class="card-title">Blog</span>
+              <span class="card-text">日々の記録や、試してみたこと</span>
+            </span>
+          </a></div>
+          <div class="column"><a class="card card--section card--project" href="/project/">
+            <span class="card-img"><svg class="motif" viewBox="0 0 68 68" aria-hidden="true"><path fill="#389826" d="M34 5 60 19 34 33 8 19Z"/><path fill="#CB3C33" d="M6 23 32 37V65L6 51Z"/><path fill="#9558B2" d="M62 23 36 37V65L62 51Z"/></svg></span>
+            <span class="card-body">
+              <span class="card-title">Projects</span>
+              <span class="card-text">自作のアプリやパッケージ</span>
+            </span>
+          </a></div>
+          <div class="column"><a class="card card--section card--julia" href="/tips/">
+            <span class="card-img"><svg class="motif" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="19" r="14" fill="#389826"/><circle cx="17" cy="49" r="14" fill="#CB3C33"/><circle cx="51" cy="49" r="14" fill="#9558B2"/></svg></span>
+            <span class="card-body">
+              <span class="card-title">Julia Tips</span>
+              <span class="card-text">Julia言語に関連すること</span>
+            </span>
+          </a></div>
+        </div></div>
+
+        <h2 class="home__heading">新しい記事</h2>
+        <div class="cards"><div class="row">
+<div class="column "><a class="card" href="/tips/lbm/">
+  <span class="card-img"><img src="/assets/tips/lbm/baffled_stream.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">27 Dec 2026</span>
+    <span class="card-title">格子ボルツマン法</span>
+    <span class="card-text">AIと短いコードで流体計算</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/blog/diet/">
+  <span class="card-img"><img src="/assets/blog/DALLE2024-02-07.webp" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">8 Feb 2024</span>
+    <span class="card-title">奇数月ダイエット</span>
+    <span class="card-text">生活習慣改善</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/blog/ipadpro/">
+  <span class="card-img"><img src="/assets/blog/DSC00952.JPG" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">5 Dec 2021</span>
+    <span class="card-title">iPad debut</span>
+    <span class="card-text">iPad proを導入してみた</span>
+  </span>
+</a></div>
+</div></div>
+
       </section>
     </article>
 
     <!-- シェアボタン --> 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 <!-- シェアボタン -->
 <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
@@ -155,8 +153,9 @@
         <div class="page__footer-follow">
           <ul class="social-icons">
             <li><strong>Follow:</strong></li>
-            <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+            <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
             <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
           </ul>
         </div>
         <div class="page__footer-copyright">&copy; Kei Hanafusa. Powered by <a href="https://github.com/tlienart/Franklin.jl">Franklin</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>

@@ -1,0 +1,207 @@
+/* カードとトップページ。ほかのCSSより後に読み込む */
+
+/* ---- カード ----
+   .column の幅を基準に、カードの形を切り替える（コンテナクエリ）。
+   狭いとき: 画像が上、文字が下。広いとき: 画像が左、文字が右。 */
+.cards .row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: 18px;
+  margin: 1.5em 0;
+}
+.cards .row::after { content: none; }
+.cards .row > p:empty { display: none; }
+.cards .column {
+  container-type: inline-size;
+  min-width: 0;
+}
+.cards .column.feature { grid-column: 1 / -1; }
+.cards .column > p { height: 100%; margin: 0; }
+
+.cards a.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #ece7e5;
+  border-radius: 14px;
+  background: #fff;
+  color: #3d4144;
+  font-family: "Noto Sans JP", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  text-align: left;
+  text-decoration: none;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.cards a.card:hover,
+.cards a.card:focus-visible {
+  border-color: #f0b7c0;
+  box-shadow: 0 10px 24px rgba(90, 50, 60, .13);
+  transform: translateY(-3px);
+}
+.cards a.card:focus-visible { outline: 3px solid #4063D8; outline-offset: 2px; }
+
+.card-img {
+  display: block;
+  flex: none;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #f6f1ef;
+}
+.cards .card-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  object-fit: cover;
+  transition: transform .4s;
+}
+.cards a.card:hover .card-img img { transform: scale(1.04); }
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 14px 16px 16px;
+}
+.card-meta { color: #75797c; font-size: 12px; }
+.card-title { font-size: 17px; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.card-text { color: #5f6467; font-size: 13px; }
+
+@container (min-width: 280px) {
+  .cards a.card { flex-direction: row; }
+  .card-body { justify-content: center; }
+  .card-img { width: 38%; aspect-ratio: auto; min-height: 112px; position: relative; }
+  .cards .card-img img { position: absolute; inset: 0; }
+}
+@container (min-width: 480px) {
+  .card-img { width: 50%; min-height: 210px; }
+  .card-body { padding: 20px 26px; gap: 6px; }
+  .card-title { font-size: 23px; }
+  .card-text { font-size: 15px; }
+}
+
+/* 画像のないカード（\textcard） */
+.cards a.card--text { background: linear-gradient(150deg, #fff 55%, #fdf0f2); }
+.card--text .card-body { padding: 20px 18px; }
+.card--text .card-title { font-family: yozakura, "Noto Sans JP", sans-serif; font-size: 26px; font-weight: 400; line-height: 1.7; }
+
+/* ---- 共有ボタン ---- */
+.share {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 1.8em 0;
+}
+.share__label { margin-right: 4px; color: #75797c; font-size: 13px; letter-spacing: .08em; }
+.share a, .share button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 1px solid #e2dcda;
+  border-radius: 50%;
+  background: #fff;
+  color: #6b7073;
+  font-size: 16px;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .2s, border-color .2s, color .2s;
+}
+.share svg { width: 16px; height: 16px; }
+.share a:hover, .share a:focus-visible, .share button:hover, .share button:focus-visible { border-color: var(--c); background: var(--c); color: #fff; }
+.share--x { --c: #000; }
+.share--facebook { --c: #1877f2; }
+.share--hatena { --c: #00a4de; }
+.share--line { --c: #06c755; }
+.share--copy { --c: #9558B2; position: relative; }
+.share--copy.is-copied::after {
+  content: "コピーしました";
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  color: #6b7073;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* ---- トップページ ---- */
+.home { font-family: "Noto Sans JP", Helvetica, Arial, sans-serif; }
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 380px;
+  margin-bottom: 36px;
+  overflow: hidden;
+  background: linear-gradient(100deg, #fff 30%, #fdf1f3);
+}
+.hero__text {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1em;
+}
+.hero__title {
+  margin: 0;
+  color: #3d4144;
+  font-family: yozakura, sans-serif;
+  font-size: clamp(50px, 7.4vw, 104px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+.hero__lead { margin: 20px 0 0; color: #3d4144; font-size: clamp(19px, 2vw, 25px); font-weight: 700; line-height: 1.7; }
+.hero__photo {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 48%;
+  border-radius: 46% 0 0 54% / 62% 0 0 38%;
+  background: url("/assets/design/sakura.webp") 72% 50% / cover;
+}
+
+.home .page__content .row { grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.home .page__content .cards--section .row { margin-top: 0; }
+.card--section .card-img { display: grid; place-items: center; aspect-ratio: 16 / 9; }
+.card--section .motif { width: 88px; height: 88px; transition: transform .4s; }
+.card--section:hover .motif { transform: rotate(-8deg) scale(1.08); }
+.card--blog .card-img { background: #fdecef; }
+.card--project .card-img { background: #eaf0fb; }
+.card--julia .card-img { background: #f1ecf7; }
+.card--section .card-title { font-family: yozakura, sans-serif; font-size: 32px; font-weight: 400; line-height: 1.75; }
+.card--section .card-text { font-size: 14px; }
+@container (min-width: 280px) {
+  .card--section .card-img { aspect-ratio: auto; }
+}
+.home__heading {
+  margin: 48px 0 0;
+  padding: 0;
+  border: 0;
+  font-family: "Noto Sans JP", Helvetica, Arial, sans-serif;
+  font-size: 21px;
+}
+
+@media (max-width: 1100px) {
+  .home .page__content .row { gap: 16px; }
+}
+@media (max-width: 700px) {
+  .hero { display: block; min-height: 0; margin-bottom: 24px; }
+  .hero__photo { position: static; width: auto; height: 190px; border-radius: 0 0 0 90px; }
+  .hero__text { padding: 30px 1em 26px; }
+  .home .page__content .row { grid-template-columns: 1fr; gap: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cards a.card, .cards .card-img img, .card--section .motif { transition: none; }
+}
+
+/* プロフィール欄とフッターのXアイコン（Font Awesome 5にはXのロゴがない） */
+.social-icons .icon-x { width: 1.25em; height: .9em; vertical-align: -.08em; color: #000; }

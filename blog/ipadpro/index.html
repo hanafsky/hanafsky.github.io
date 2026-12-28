@@ -19,6 +19,7 @@
 <link rel="icon" href="/assets/favicon.ico">
 <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/earlyaccess/notosansjp.css" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
 
 <!--[if IE ]>
@@ -46,9 +47,9 @@
       <nav id="site-nav" class="greedy-nav">
         <a class="site-title" href="/">Hanafsky.com</a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/blog/" >Blog</a></li>
           <li class="masthead__menu-item"><a href="/project/" >Projects</a></li>
+          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/about/">About</a></li>
         </ul>
         <button class="greedy-nav__toggle hidden" type="button">
@@ -77,8 +78,9 @@
             <ul class="author__urls social-icons">
               <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
                 <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name">Osaka, Japan</span></li>
-              <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+              <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
               <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+              <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
             </ul>
           </div>
 
@@ -104,25 +106,13 @@
 <!-- Content appended here -->
 <div class="franklin-content">
 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/blog/ipadpro&text=iPad proを導入&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/blog/ipadpro" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/blog/ipadpro&title=iPad proを導入"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/blog/ipadpro&title=iPad proを導入"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/ipadpro'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/blog/ipadpro&text=iPad proを導入" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/blog/ipadpro" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/blog/ipadpro&title=iPad proを導入" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/ipadpro" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/blog/ipadpro').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 
 <div class="franklin-toc"><ol><li><a href="#経緯">経緯</a></li><li><a href="#スペック">スペック</a></li><li><a href="#定番のアプリ">定番のアプリ</a><ol><li><a href="#good_note_5">Good Note 5</a></li><li><a href="#lumafusion">LumaFusion</a></li><li><a href="#procreate">Procreate</a></li></ol></li><li><a href="#音楽関連">音楽関連</a><ol><li><a href="#imslp">IMSLP</a></li><li><a href="#flat">Flat </a></li><li><a href="#piascore">piascore</a></li></ol></li><li><a href="#課題">課題</a><ol><li><a href="#ファイル整理をやりにくい">ファイル整理をやりにくい。</a></li><li><a href="#重い">重い</a></li></ol></li><li><a href="#今後">今後</a></li></ol></div>
@@ -220,25 +210,13 @@
 <h2 id="今後"><a href="#今後" class="header-anchor">今後</a></h2>
 <p>今回は、とりあえず定番のアプリを入れて使ってみました。 音楽関連はDTMにも興味があるので、時間を作って色々トライしていきたいと思います。 また、iPadとMacと色々連携できるようなので、M1 Maxを搭載したMac miniが発売されたら購入を検討してもいいかなと思っています。 それでは。</p>
 <p> <p style="text-align:right">  めでたしめでたし </p> 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/blog/ipadpro&text=iPad proを導入&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/blog/ipadpro" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/blog/ipadpro&title=iPad proを導入"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/blog/ipadpro&title=iPad proを導入"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/ipadpro'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/blog/ipadpro&text=iPad proを導入" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/blog/ipadpro" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/blog/ipadpro&title=iPad proを導入" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/ipadpro" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/blog/ipadpro').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
  
   <div class="prev-next-link">
@@ -267,7 +245,7 @@
 
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: December 27, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 28, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
@@ -282,8 +260,9 @@
         <div class="page__footer-follow">
           <ul class="social-icons">
             <li><strong>Follow:</strong></li>
-            <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+            <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
             <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
           </ul>
         </div>
         <div class="page__footer-copyright">&copy; Kei Hanafusa. Powered by <a href="https://github.com/tlienart/Franklin.jl">Franklin</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>

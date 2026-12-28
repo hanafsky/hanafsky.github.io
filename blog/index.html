@@ -19,6 +19,7 @@
 <link rel="icon" href="/assets/favicon.ico">
 <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/earlyaccess/notosansjp.css" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
 
 <!--[if IE ]>
@@ -46,9 +47,9 @@
       <nav id="site-nav" class="greedy-nav">
         <a class="site-title" href="/">Hanafsky.com</a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/blog/" >Blog</a></li>
           <li class="masthead__menu-item"><a href="/project/" >Projects</a></li>
+          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/about/">About</a></li>
         </ul>
         <button class="greedy-nav__toggle hidden" type="button">
@@ -77,8 +78,9 @@
             <ul class="author__urls social-icons">
               <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
                 <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name">Osaka, Japan</span></li>
-              <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+              <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
               <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+              <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
             </ul>
           </div>
 
@@ -105,79 +107,72 @@
 <div class="franklin-content">
 <h1 id="blog"><a href="#blog" class="header-anchor">Blog </a></h1>
 <p>julia言語以外のことを書いていきます。 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/blog/&text=ブログ&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/blog/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/blog/&title=ブログ"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/blog/&title=ブログ"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/blog/&text=ブログ" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/blog/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/blog/&title=ブログ" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/blog/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 </p>
 <h2 id="トピック"><a href="#トピック" class="header-anchor">トピック</a></h2>
-<div class="cards"><div class="row"><div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/blog/DALLE2024-02-07.webp" alt="No image"></p>  </p>
-<div class="title">奇数月ダイエット</div>
-<div class="vitae">8 Feb 2024</div>
-<div class="description">生活習慣改善</div>
-<p><button class="button" onclick="location.href='/blog/diet'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/blog/DSC00952.JPG" alt="No image"></p>  </p>
-<div class="title">iPad debut</div>
-<div class="vitae">5 Dec 2021</div>
-<div class="description">iPad proを導入してみた</div>
-<p><button class="button" onclick="location.href='/blog/ipadpro'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/blog/cd040d37faa8fbf6efbfd87a00529edb.png" alt="No image"></p>  </p>
-<div class="title">体験記</div>
-<div class="vitae">20 Sep 2021</div>
-<div class="description">JDLA認定G検定・E資格</div>
-<p><button class="button" onclick="location.href='/blog/jdla'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/blog/mermaid.jpg" alt="No image"></p>  </p>
-<div class="title">mermaid.js</div>
-<div class="vitae">18 Apr 2021</div>
-<div class="description">フローチャートの書き方メモ</div>
-<p><button class="button" onclick="location.href='/blog/mermaid'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><p><p style="text-align:center"><img src="/assets/blog/typewriter.jpg" alt="No image"></p>  </p>
-<div class="title">HHKBの話</div>
-<div class="vitae">6 Apr 2021</div>
-<div class="description">高級キーボードのカスタマイズ</div>
-<p><button class="button" onclick="location.href='/blog/hhkb'">読む</button></p></div></div></div></div></div>
+<div class="cards"><div class="row">
+<div class="column feature"><a class="card" href="/blog/diet/">
+  <span class="card-img"><img src="/assets/blog/DALLE2024-02-07.webp" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">8 Feb 2024</span>
+    <span class="card-title">奇数月ダイエット</span>
+    <span class="card-text">生活習慣改善</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/blog/ipadpro/">
+  <span class="card-img"><img src="/assets/blog/DSC00952.JPG" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">5 Dec 2021</span>
+    <span class="card-title">iPad debut</span>
+    <span class="card-text">iPad proを導入してみた</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/blog/jdla/">
+  <span class="card-img"><img src="/assets/blog/cd040d37faa8fbf6efbfd87a00529edb.png" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">20 Sep 2021</span>
+    <span class="card-title">体験記</span>
+    <span class="card-text">JDLA認定G検定・E資格</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/blog/mermaid/">
+  <span class="card-img"><img src="/assets/blog/mermaid.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">18 Apr 2021</span>
+    <span class="card-title">mermaid.js</span>
+    <span class="card-text">フローチャートの書き方メモ</span>
+  </span>
+</a></div>
+<div class="column "><a class="card" href="/blog/hhkb/">
+  <span class="card-img"><img src="/assets/blog/typewriter.jpg" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">6 Apr 2021</span>
+    <span class="card-title">HHKBの話</span>
+    <span class="card-text">高級キーボードのカスタマイズ</span>
+  </span>
+</a></div>
+</div></div>
 
 <p>
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/blog/&text=ブログ&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/blog/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/blog/&title=ブログ"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/blog/&title=ブログ"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/blog/&text=ブログ" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/blog/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/blog/&title=ブログ" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/blog/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/blog/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
   <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button> </p>
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: December 27, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 28, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
@@ -192,8 +187,9 @@
         <div class="page__footer-follow">
           <ul class="social-icons">
             <li><strong>Follow:</strong></li>
-            <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+            <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
             <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
           </ul>
         </div>
         <div class="page__footer-copyright">&copy; Kei Hanafusa. Powered by <a href="https://github.com/tlienart/Franklin.jl">Franklin</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>

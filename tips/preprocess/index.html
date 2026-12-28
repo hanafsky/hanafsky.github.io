@@ -20,6 +20,7 @@
 <link rel="icon" href="/assets/favicon.ico">
 <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/earlyaccess/notosansjp.css" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
 
 <!--[if IE ]>
@@ -47,9 +48,9 @@
       <nav id="site-nav" class="greedy-nav">
         <a class="site-title" href="/">Hanafsky.com</a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/blog/" >Blog</a></li>
           <li class="masthead__menu-item"><a href="/project/" >Projects</a></li>
+          <li class="masthead__menu-item"><a href="/tips/" >Julia-tips</a></li>
           <li class="masthead__menu-item"><a href="/about/">About</a></li>
         </ul>
         <button class="greedy-nav__toggle hidden" type="button">
@@ -78,8 +79,9 @@
             <ul class="author__urls social-icons">
               <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
                 <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name">Osaka, Japan</span></li>
-              <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+              <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
               <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+              <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
             </ul>
           </div>
 
@@ -107,25 +109,13 @@
 <div class="date">30 May 2021</div>
 <p><div class="titleimage"><img src="/assets/tips/preprocess.jpg" alt="" >
 <div style="text-align:right; font-size:small; color:grey">(src=https://pixabay.com/photos/food-salad-raw-carrots-1209503/)</div></div> 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/tips/preprocess/&text=juliaで前処理大全&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/tips/preprocess/" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/tips/preprocess/&title=juliaで前処理大全"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/tips/preprocess/&title=juliaで前処理大全"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/preprocess/'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/tips/preprocess/&text=juliaで前処理大全" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/tips/preprocess/" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/tips/preprocess/&title=juliaで前処理大全" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/preprocess/" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/tips/preprocess/').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 </p>
 <p>データの前処理をjuliaでやっているのですが、 一冊くらいはちゃんとした前処理の本を読んだほうがいいだろうと思い、ホクソエムにお勤めの方が書かれた <a href="https://gihyo.jp/book/2018/978-4-7741-9647-3">前処理大全</a>という本を読んでみました。</p>
@@ -134,46 +124,66 @@
 <p>今回は自分用にjulia版<a href="#footnote-1" class="footnote">[1]</a>のレシピをまとめたいと思います。</p>
 <h2 id="お品書き"><a href="#お品書き" class="header-anchor">お品書き</a></h2>
 <p>長くなるのでカードを作りました。</p>
-<div class="cards"><div class="row"><div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Extraction</div>
-<div class="title"><div style="text-align:center">  2.抽出 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/extraction'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Aggregation</div>
-<div class="title"><div style="text-align:center">  3.集約 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/aggregation'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Join</div>
-<div class="title"><div style="text-align:center">  4.結合 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/join'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Split</div>
-<div class="title"><div style="text-align:center">  5.分割 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/split'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Generation</div>
-<div class="title"><div style="text-align:center">  6.生成 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/generation'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Unfold</div>
-<div class="title"><div style="text-align:center">  7. 展開 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/unfold'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Numerical</div>
-<div class="title"><div style="text-align:center">  8. 数値型 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/numeric'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Category</div>
-<div class="title"><div style="text-align:center">  9. カテゴリ型 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/category'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Datatime</div>
-<div class="title"><div style="text-align:center">  10. 日時型 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/datetime'">読む</button></p></div></div></div>
-<div class="column"><div class="card"><div class="container"><div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt"> Strings</div>
-<div class="title"><div style="text-align:center">  11. 文字型 </div></div>
-
-  <p><button class="button" onclick="location.href=' /tips/preprocess/strings'">読む</button></p></div></div></div></div></div>
+<div class="cards"><div class="row"><div class="column"><a class="card card--text" href="/tips/preprocess/extraction">
+  <span class="card-body">
+    <span class="card-title">Extraction</span>
+    <span class="card-text">2.抽出</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/aggregation">
+  <span class="card-body">
+    <span class="card-title">Aggregation</span>
+    <span class="card-text">3.集約</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/join">
+  <span class="card-body">
+    <span class="card-title">Join</span>
+    <span class="card-text">4.結合</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/split">
+  <span class="card-body">
+    <span class="card-title">Split</span>
+    <span class="card-text">5.分割</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/generation">
+  <span class="card-body">
+    <span class="card-title">Generation</span>
+    <span class="card-text">6.生成</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/unfold">
+  <span class="card-body">
+    <span class="card-title">Unfold</span>
+    <span class="card-text">7. 展開</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/numeric">
+  <span class="card-body">
+    <span class="card-title">Numerical</span>
+    <span class="card-text">8. 数値型</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/category">
+  <span class="card-body">
+    <span class="card-title">Category</span>
+    <span class="card-text">9. カテゴリ型</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/datetime">
+  <span class="card-body">
+    <span class="card-title">Datatime</span>
+    <span class="card-text">10. 日時型</span>
+  </span>
+</a></div>
+<div class="column"><a class="card card--text" href="/tips/preprocess/strings">
+  <span class="card-body">
+    <span class="card-title">Strings</span>
+    <span class="card-text">11. 文字型</span>
+  </span>
+</a></div></div></div>
 <h2 id="参考資料"><a href="#参考資料" class="header-anchor">参考資料</a></h2>
 <p>参考資料としては、<a href="https://www.packtpub.com/product/julia-1-0-programming-cookbook/9781788998369">Julia 1.0 Programming CookBook</a>の著者のBogumił Kamiński先生のブログと <a href="https://www.packtpub.com/product/hands-on-design-patterns-and-best-practices-with-julia/9781838648817">Hands-On Design Patterns and Best Practices with Julia</a>の著者のTom Kwong さんのデータレングリングのvideoとブログを挙げておきます。</p>
 <ul>
@@ -214,25 +224,13 @@
 <p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES &#40;INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION&#41; HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT &#40;INCLUDING NEGLIGENCE OR OTHERWISE&#41; ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</p>
 </blockquote>
 <p>  <p style="text-align:right">  つづく </p> 
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/tips/preprocess&text=juliaで前処理大全&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/tips/preprocess" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/tips/preprocess&title=juliaで前処理大全"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/tips/preprocess&title=juliaで前処理大全"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/preprocess'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/tips/preprocess&text=juliaで前処理大全" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/tips/preprocess" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/tips/preprocess&title=juliaで前処理大全" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/tips/preprocess" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/tips/preprocess').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
  
   <div class="prev-next-link">
@@ -261,7 +259,7 @@
 
 <div class="page-foot">
   <div class="copyright">
-    &copy; Kei Hanafusa. Last modified: December 27, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
+    &copy; Kei Hanafusa. Last modified: December 28, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language</a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
@@ -276,8 +274,9 @@
         <div class="page__footer-follow">
           <ul class="social-icons">
             <li><strong>Follow:</strong></li>
-            <li><a href="https://twitter.com/hanafusakei" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+            <li><a href="https://x.com/Hanafsky" rel="nofollow noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg> X</a></li>
             <li><a href="https://github.com/hanafsky" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a href="/feed.xml"><i class="fas fa-fw fa-rss" aria-hidden="true"></i> RSS</a></li>
           </ul>
         </div>
         <div class="page__footer-copyright">&copy; Kei Hanafusa. Powered by <a href="https://github.com/tlienart/Franklin.jl">Franklin</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
