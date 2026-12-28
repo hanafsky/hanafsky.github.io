@@ -145,6 +145,7 @@ function listposts(dir)
          title = getvar(:title, "Untitled"),
          img = getvar(:titleimage, "/assets/blank.jpg"),
          description = getvar(:description, ""),
+         kind = getvar(:kind, ""),
          date = Date(getvar(:published, "1 April 2021"), dateformat"d U Y"))
     end
     return sort(posts, by = p -> p.date, rev = true)
@@ -152,11 +153,14 @@ end
 
 """
     {{blogposts dir}}
+    {{blogposts dir kind}}
 Plug in the list of blog posts contained in the `dir` folder.
 3件以上あるときは、最新の記事を大きく見せる。
+`kind` を付けると、ページの先頭で同じ `kind` を書いた記事だけを並べる。
 """
 @delay function hfun_blogposts(params)# paramsはblogなどのディレクトリ
     posts = listposts(params[1])
+    length(params) > 1 && filter!(p -> p.kind == params[2], posts)
     cards = [postcard(p, class = i == 1 && length(posts) ≥ 3 ? "feature" : "")
              for (i, p) ∈ enumerate(posts)]
     return "<div class=\"cards\"><div class=\"row\">\n$(join(cards))</div></div>\n"

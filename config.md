@@ -96,6 +96,16 @@ For instance:
 ~~~
 }
 
+\newcommand{\playgame}[3]{
+~~~
+<div class="game-play" data-src="!#1" data-title="!#2">
+  <button type="button" class="game-play__start"><img src="!#3" alt=""><span class="game-play__label">▶ ブラウザで遊ぶ</span></button>
+  <div class="game-play__bar"><button type="button" class="game-play__full" hidden>全画面にする</button><a href="!#1" target="_blank" rel="noopener">新しいタブで開く</a></div>
+</div>
+<script src="/libs/game/play.js" defer></script>
+~~~
+}
+
 \newcommand{\prettyshow}[1]{
 @@code-output \output{#1} @@
 }

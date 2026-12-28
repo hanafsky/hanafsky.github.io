@@ -3,6 +3,7 @@ title="蔵 Kura"
 description="ターミナルで動く2画面ファイラー"
 titleimage="/assets/project/kura-preview.gif"
 published="27 December 2026"
+kind="app"
 hascode=true
 +++
 # 2画面ファイラー 蔵 Kura

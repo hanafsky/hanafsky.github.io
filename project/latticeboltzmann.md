@@ -3,6 +3,7 @@ title="格子ボルツマン法"
 description="流体計算のLatticeBoltzmann.jl"
 titleimage="/assets/tips/lbm/baffled_stream.jpg"
 published="27 December 2026"
+kind="app"
 hascode=true
 +++
 # 格子ボルツマン法ソルバー LatticeBoltzmann.jl

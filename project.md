@@ -3,8 +3,12 @@ title = "Projects"
 +++
 # Projects
 
-これまでに作ったアプリなどを紹介します。
+これまでに作ったアプリやゲームを紹介します。
 
-{{blogposts project}}
+## アプリとパッケージ
+{{blogposts project app}}
+
+## ゲーム
+{{blogposts project game}}
 
 \backtotop
