@@ -205,3 +205,43 @@
 
 /* プロフィール欄とフッターのXアイコン（Font Awesome 5にはXのロゴがない） */
 .social-icons .icon-x { width: 1.25em; height: .9em; vertical-align: -.08em; color: #000; }
+
+/* ---- ゲームの紹介ページ ---- */
+.game-play { margin: 1.8em 0; font-family: "Noto Sans JP", Helvetica, Arial, sans-serif; }
+.game-play__start, .game-play iframe {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 14px;
+  background: #ede6d6;
+}
+.game-play__start { cursor: pointer; }
+.game-play .game-play__start img { display: block; width: 100%; height: 100%; margin: 0; padding: 0; object-fit: cover; filter: brightness(.72); transition: filter .2s; }
+.game-play__start:hover img { filter: brightness(.82); }
+.game-play__start:focus-visible { outline: 3px solid #4063D8; outline-offset: 3px; }
+.game-play__label {
+  position: absolute;
+  right: 5%;
+  bottom: 8%;
+  padding: .7em 1.5em;
+  border-radius: 999px;
+  background: #fff;
+  color: #b52f27;
+  font-size: clamp(16px, 2.2vw, 21px);
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(40, 20, 10, .35);
+}
+.game-play__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 10px; color: #75797c; font-size: 14px; line-height: 1.6; }
+.game-play__full { padding: 0; border: 0; background: none; color: #0645c4; font: inherit; cursor: pointer; }
+
+.game-dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px; margin: 1.5em 0; font-family: "Noto Sans JP", Helvetica, Arial, sans-serif; }
+.franklin-content .game-dl a { display: block; padding: 16px 20px; border: 1px solid #ece7e5; border-radius: 14px; background: linear-gradient(150deg, #fff 55%, #fdf0f2); color: #3d4144; line-height: 1.6; text-decoration: none; transition: box-shadow .2s, border-color .2s; }
+.franklin-content .game-dl a:is(:hover, :focus-visible) { border-color: #f0b7c0; box-shadow: 0 8px 20px rgba(90, 50, 60, .13); }
+.game-dl b { display: block; font-size: 17px; }
+.game-dl span { color: #75797c; font-size: 13px; }
