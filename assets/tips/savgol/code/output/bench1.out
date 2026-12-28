@@ -1,2 +1,2 @@
-  693.524 ns (2 allocations: 704 bytes)
-  678.711 ns (19 allocations: 3.09 KiB)
+  550.219 ns (2 allocations: 704 bytes)
+  685.487 ns (19 allocations: 3.09 KiB)
