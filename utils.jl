@@ -118,45 +118,58 @@ function env_cap(com, _)
 end
 
 """
-    {{blogposts}}
-Plug in the list of blog posts contained in the `/blog/` folder.
+記事カード1枚分のHTML。`\\card` などのマクロ（config.md）と同じ構造にする。
+"""
+function postcard(p; class="")
+    return """
+    <div class="column $class"><a class="card" href="$(p.url)">
+      <span class="card-img"><img src="$(p.img)" alt="" loading="lazy"></span>
+      <span class="card-body">
+        <span class="card-meta">$(Dates.format(p.date, "d u Y"))</span>
+        <span class="card-title">$(p.title)</span>
+        <span class="card-text">$(p.description)</span>
+      </span>
+    </a></div>
+    """
+end
+
+"""
+`dir` の記事の情報を、日付の新しい順に返す。テンプレートは除く。
+"""
+function listposts(dir)
+    files = filter(f -> endswith(f, ".md") && !endswith(f, "_template.md"), readdir(dir))
+    posts = map(files) do file
+        path = "$dir/$(splitext(file)[1])"
+        getvar(name, default) = something(pagevar(path, name), default)
+        (url = "/$path/",
+         title = getvar(:title, "Untitled"),
+         img = getvar(:titleimage, "/assets/blank.jpg"),
+         description = getvar(:description, ""),
+         date = Date(getvar(:published, "1 April 2021"), dateformat"d U Y"))
+    end
+    return sort(posts, by = p -> p.date, rev = true)
+end
+
+"""
+    {{blogposts dir}}
+Plug in the list of blog posts contained in the `dir` folder.
+3件以上あるときは、最新の記事を大きく見せる。
 """
 @delay function hfun_blogposts(params)# paramsはblogなどのディレクトリ
-    io = IOBuffer()
-    write(io,"\n @@cards @@row \n")
-    path=params[1]
-    posts = filter!(p->endswith(p,".md"), readdir(path))
-    days = Vector{Date}(undef, length(posts))
-    lines = Vector{String}(undef,length(posts))
-    for (i, post) ∈ enumerate(posts)
-        ps = split(post)[1]
-        url = "/$path/$ps"
-        lurl = split(url,".")[1]
-        surl = strip(url, '/')
-        title = pagevar(surl, :title)
-        title === nothing && (title = "Untitled")
-        img = pagevar(surl,:titleimage)
-        img === nothing && (img = "/assets/blank.jpg")
-        description = pagevar(surl, :description)
-        pubdate = pagevar(surl, :published)
-        if isnothing(pubdate)
-            date = Date(2021,04,01)
-        else
-            date = Date(pubdate, dateformat"d U Y")
-        end
-        days[i] = date
-        lines[i] = """\n @@column @@card @@container
-                         ~~~<p style="text-align:center"><img src="$img" alt="No image"></p> ~~~ 
-                         @@title $title @@
-                         @@vitae $(Dates.format(date,"d u Y")) @@ 
-                         @@description $(description) @@ 
-                       ~~~<p><button class="button" onclick="location.href='$lurl'">読む</button></p> ~~~ @@ @@ @@ \n
-                   """ 
-    end
-    foreach(line -> write(io, line), lines[sortperm(days, rev=true)])
-    write(io,"\n @@ @@\n")
-    r = Franklin.fd2html(String(take!(io)), internal=true)
-    return r
+    posts = listposts(params[1])
+    cards = [postcard(p, class = i == 1 && length(posts) ≥ 3 ? "feature" : "")
+             for (i, p) ∈ enumerate(posts)]
+    return "<div class=\"cards\"><div class=\"row\">\n$(join(cards))</div></div>\n"
+end
+
+"""
+    {{latestposts n dir1 dir2 ...}}
+複数のディレクトリから、新しい記事をn件並べる（トップページ用）。
+"""
+@delay function hfun_latestposts(params)
+    posts = sort(reduce(vcat, listposts.(params[2:end])), by = p -> p.date, rev = true)
+    cards = postcard.(first(posts, parse(Int, params[1])))
+    return "<div class=\"cards\"><div class=\"row\">\n$(join(cards))</div></div>\n"
 end
 
 @delay function hfun_inserttitle(params)

@@ -74,37 +74,26 @@ For instance:
 ~~~
 }
 \newcommand{\card}[5]{
-@@card
-
-~~~<p style="text-align:center"><img src="!#1" alt="No Image"></p>~~~
-  @@container
-  @@title
-  \center{#2}
-  @@
-  @@vitae
-  \center{#5}
-  @@
-  @@description
-  \center{#3}
-  @@
-  ~~~
-  <p><button class="button" onclick="location.href='!#4'">読む</button></p>
-  ~~~
-  @@
-@@
+~~~
+<a class="card" href="!#4">
+  <span class="card-img"><img src="!#1" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-meta">!#5</span>
+    <span class="card-title">!#2</span>
+    <span class="card-text">!#3</span>
+  </span>
+</a>
+~~~
 }
 \newcommand{\textcard}[3]{
-@@card
-  @@container
-~~~<div style="font-family:yozakura; font-size:150%; text-align:center;padding-top:30pt;padding-bottom:15pt">#1</div>~~~
-  @@title
-  \center{#2}
-  @@
-  ~~~
-  <p><button class="button" onclick="location.href='#3'">読む</button></p>
-  ~~~
-  @@
-@@
+~~~
+<a class="card card--text" href="!#3">
+  <span class="card-body">
+    <span class="card-title">!#1</span>
+    <span class="card-text">!#2</span>
+  </span>
+</a>
+~~~
 }
 
 \newcommand{\prettyshow}[1]{
@@ -162,25 +151,13 @@ For instance:
 <!-- シェアボタン -->
 \newcommand{\share}[2]{
 ~~~
-<div class="sns-container top">
-  <div class="sns-box b-twitter">
-    <a href="https://twitter.com/share?url=https://hanafsky.com/!#1&text=!#2&via=HanafusaKei&related=HanafusaKei"
-    target="_blank" rel="nofollow"><i class="fab fa-twitter"></i></a></div>
-  <div class="sns-box b-facebook">
-    <a href="http://www.facebook.com/share.php?u=https://hanafsky.com/!#1" 
-    target="_blank" rel="nofollow"><i class="fab fa-facebook"></i></a></div>
-  <div class="sns-box b-hatena">
-    <a href="http://b.hatena.ne.jp/add?mode=confirm&url=http://hanafsky.com/!#1&title=!#2"
-    target="_blank" rel="nofollow"><span class="icon-hatena"></span></a></div>
-  <div class="sns-box b-pocket">
-    <a href="http://getpocket.com/edit?url=https://hanafsky.com/!#1&title=!#2"
-    rel="nofollow" target="_blank"><i class="fab fa-get-pocket"></i></a></div>
-  <div class="sns-box b-feedly">
-    <a href="http://feedly.com/i/subscription/feed/https://hanafsky.com/feed"
-    rel="nofollow" target="_blank"><span class="icon-feedly"></i></a></div>
-  <div class="sns-box b-line">
-    <a href='https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/!#1'
-    target='blank' rel="nofollow"><span class="icon-line"></span></a></div>
+<div class="share">
+  <span class="share__label">Share</span>
+  <a class="share--x" href="https://x.com/intent/post?url=https://hanafsky.com/!#1&text=!#2" target="_blank" rel="nofollow noopener" aria-label="Xで共有"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a>
+  <a class="share--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://hanafsky.com/!#1" target="_blank" rel="nofollow noopener" aria-label="Facebookで共有"><i class="fab fa-facebook-f"></i></a>
+  <a class="share--hatena" href="https://b.hatena.ne.jp/add?mode=confirm&url=https://hanafsky.com/!#1&title=!#2" target="_blank" rel="nofollow noopener" aria-label="はてなブックマークに追加"><span class="icon-hatena"></span></a>
+  <a class="share--line" href="https://social-plugins.line.me/lineit/share?url=https://hanafsky.com/!#1" target="_blank" rel="nofollow noopener" aria-label="LINEで送る"><span class="icon-line"></span></a>
+  <button class="share--copy" type="button" aria-label="リンクをコピー" onclick="navigator.clipboard.writeText('https://hanafsky.com/!#1').then(() => this.classList.add('is-copied'))"><i class="fas fa-link"></i></button>
 </div>
 ~~~
 }
