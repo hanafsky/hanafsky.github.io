@@ -61,10 +61,16 @@ graph LR
 
 ~~~<a href="https://github.com/JuliaWeb/HTTP.jl"><img src="https://github-link-card.s3.ap-northeast-1.amazonaws.com/JuliaWeb/HTTP.jl.png" width="460px"></a>~~~
 
-```julia:patent1
+```julia
 using HTTP
 patentURL="https://patents.google.com/patent/US9839852"
 r=HTTP.request("GET", patentURL)
+@show r.status
+```
+<!-- 上のコードは表示だけ。Google Patentsに断られると公開が止まるので、ビルドでは保存したHTMLを読む -->
+```julia:patent1
+#hideall
+r = (status = 200, body = read("_literate/patent/US9839852.html"))
 @show r.status
 ```
 
