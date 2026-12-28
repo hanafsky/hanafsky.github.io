@@ -17,6 +17,9 @@ dl="https://github.com/hanafsky/katahame-web/releases/download/v0.6"
 
 \playgame{/katahame-web/index.html}{かたはめ}{/assets/project/katahame/title.webp}
 
+Web版は体験版で、「やさしい」だけを遊べます。
+「ふつう」と「むずかしい」は、[Mac版とWindows版](#ダウンロード)で遊べます。
+
 パソコンのブラウザ向けです。押すと約16MBを読み込みます。
 最初は音が出ません。ゲームの右上の「音を出す」を押すと、曲と効果音が鳴ります。
 
@@ -38,6 +41,8 @@ dl="https://github.com/hanafsky/katahame-web/releases/download/v0.6"
 \luminous{/assets/project/katahame/solid.webp}
 
 ## ダウンロード
+Mac版とWindows版では、3つの難易度をすべて遊べます。
+
 ~~~
 <div class="game-dl">
 <a href="{{fill dl}}/Katahame-0.6-macos.zip"><b>Mac版</b><span>0.6 / zip 64MB / Apple Silicon・Intel</span></a>
